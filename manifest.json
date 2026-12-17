@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-  "version": "0.3.1",
+  "version": "0.2.0",
   "id": "Charc0al.Smoking",
   "name": "Smoking",
   "description": "Makes cigarettes, cigars, and joints smokeable. Light up, 47.",
@@ -890,5 +890,5 @@
       "toChunk": 0
     }
   ],
-  "updateCheck": "https://github.com/charc0al/HM3_Smoking/releases/latest/download/updates.json"
+  "updateCheck": "https://github.com/charc0al/HM3_Smoking47/releases/latest/download/updates.json"
 }
