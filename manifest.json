@@ -22,6 +22,94 @@
       "UI_STONED47_ACTION_PASS_TIME": "Pass time",
       "UI_STONED47_JOINT_NAME": "Joint",
       "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
+    },
+    "french": {
+      "UI_STONED47_ACTION_SMOKE": "Fumeur",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumeur",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumeur",
+      "UI_STONED47_ACTION_OFFER": "Offrir",
+      "UI_STONED47_ACTION_SHARE": "Partager",
+      "UI_STONED47_ACTION_GET_STONED": "Se défoncer",
+      "UI_STONED47_ACTION_PASS_TIME": "Passer le temps",
+      "UI_STONED47_JOINT_NAME": "Joint",
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
+    },
+    "italian": {
+      "UI_STONED47_ACTION_SMOKE": "Fumo",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumo",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumo",
+      "UI_STONED47_ACTION_OFFER": "Offrire",
+      "UI_STONED47_ACTION_SHARE": "Condividere",
+      "UI_STONED47_ACTION_GET_STONED": "Sballati",
+      "UI_STONED47_ACTION_PASS_TIME": "Trascorrere il tempo",
+      "UI_STONED47_JOINT_NAME": "Canna di hashish",
+      "UI_STONED47_JOINT_MK_II_NAME": "Canna di hashish Mk II"
+    },
+    "german": {
+      "UI_STONED47_ACTION_SMOKE": "Rauchen",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Rauchen",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Rauchen",
+      "UI_STONED47_ACTION_OFFER": "Bieten",
+      "UI_STONED47_ACTION_SHARE": "Teilen",
+      "UI_STONED47_ACTION_GET_STONED": "Kiff dich zu",
+      "UI_STONED47_ACTION_PASS_TIME": "Zeit vertreiben",
+      "UI_STONED47_JOINT_NAME": "Joint",
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
+    },
+    "spanish": {
+      "UI_STONED47_ACTION_SMOKE": "Sumar",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumar",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumar",
+      "UI_STONED47_ACTION_OFFER": "Ofrecer",
+      "UI_STONED47_ACTION_SHARE": "Compartir",
+      "UI_STONED47_ACTION_GET_STONED": "Colocarse",
+      "UI_STONED47_ACTION_PASS_TIME": "Pasar el tiempo",
+      "UI_STONED47_JOINT_NAME": "Joint",
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
+    },
+    "russian": {
+      "UI_STONED47_ACTION_SMOKE": "Покурить",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Smoking",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Smoking",
+      "UI_STONED47_ACTION_OFFER": "Offer",
+      "UI_STONED47_ACTION_SHARE": "Share",
+      "UI_STONED47_ACTION_GET_STONED": "Укуриться",
+      "UI_STONED47_ACTION_PASS_TIME": "Коротать время",
+      "UI_STONED47_JOINT_NAME": "Косяк",
+      "UI_STONED47_JOINT_MK_II_NAME": "Косяк Mk II"
+    },
+    "chineseSimplified": {
+      "UI_STONED47_ACTION_SMOKE": "吸烟",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸烟",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸烟",
+      "UI_STONED47_ACTION_OFFER": "提供",
+      "UI_STONED47_ACTION_SHARE": "分享",
+      "UI_STONED47_ACTION_GET_STONED": "变得恍惚",
+      "UI_STONED47_ACTION_PASS_TIME": "打发时间",
+      "UI_STONED47_JOINT_NAME": "大麻烟卷",
+      "UI_STONED47_JOINT_MK_II_NAME": "大麻烟卷 Mk II"
+    },
+    "chineseTraditional": {
+      "UI_STONED47_ACTION_SMOKE": "吸烟",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸烟",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸烟",
+      "UI_STONED47_ACTION_OFFER": "提供",
+      "UI_STONED47_ACTION_SHARE": "分享",
+      "UI_STONED47_ACTION_GET_STONED": "变得恍惚",
+      "UI_STONED47_ACTION_PASS_TIME": "打发时间",
+      "UI_STONED47_JOINT_NAME": "大麻烟卷",
+      "UI_STONED47_JOINT_MK_II_NAME": "大麻烟卷 Mk II"
+    },
+    "japanese": {
+      "UI_STONED47_ACTION_SMOKE": "吸う",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "喫煙",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "喫煙",
+      "UI_STONED47_ACTION_OFFER": "オファー",
+      "UI_STONED47_ACTION_SHARE": "与える",
+      "UI_STONED47_ACTION_GET_STONED": "ハイになる",
+      "UI_STONED47_ACTION_PASS_TIME": "待って",
+      "UI_STONED47_JOINT_NAME": "マリファナタバコ",
+      "UI_STONED47_JOINT_MK_II_NAME": "マリファナタバコ Mk II"
     }
   },
   "localisedLines": {
