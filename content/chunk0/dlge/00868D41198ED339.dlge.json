@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/edgy/fox/42000_story/dr42266_opjuice47diss.sweetdialog?/dr42266_opjuice47diss_47_008.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr42266_opjuice47diss_47_008",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/edgy/fox/42000_story/dr42266_opjuice47diss_47_008.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/edgy/fox/42000_story/dr42266_opjuice47diss_47_008.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\Go grab a smoke.",
+			"fr": "//(0,30)\\\\Va t'en griller une.",
+			"it": "//(0,30)\\\\Vai a farti una sigaretta.",
+			"de": "//(0,30)\\\\Geh und rauch eine.",
+			"es": "//(0,30)\\\\Ve a echarte un cigarro.",
+			"ru": "//(0,30)\\\\Иди покури.",
+			"cn": "//(0,30)\\\\去抽根烟吧。",
+			"tc": "//(0,30)\\\\去抽根煙吧。",
+			"jp": "//(0,30)\\\\一服してきな。"
+		}
+	}
+}

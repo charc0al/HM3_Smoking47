@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/mumbai/25000_mongoose/25000_story/dr25251_barber_47doneshavingrandom.sweetdialog?/dr25251_barber_47doneshavingrandom_47_002.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr25251_barber_47doneshavingrandom_47_002",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/mumbai/25000_mongoose/25000_story/dr25251_barber_47doneshavingrandom_47_002.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/mumbai/25000_mongoose/25000_story/dr25251_barber_47doneshavingrandom_47_002.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\Okay, good as new.",
+			"fr": "//(0,30)\\\\Bien, comme neuf.",
+			"it": "//(0,30)\\\\Ok, come nuovo.",
+			"de": "//(0,30)\\\\Okay, so gut wie neu.",
+			"es": "//(0,30)\\\\Vale, como nuevo.",
+			"ru": "//(0,30)\\\\Вот так. Лучше нового.",
+			"cn": "//(0,30)\\\\焕然一新。",
+			"tc": "//(0,30)\\\\煥然一新。",
+			"jp": "//(0,30)\\\\サッパリしましたよ。"
+		}
+	}
+}

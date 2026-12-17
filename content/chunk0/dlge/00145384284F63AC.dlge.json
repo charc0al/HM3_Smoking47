@@ -1,0 +1,16 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/island/29000_ambient/da29155_keep47serveguests.sweetdialog?/da29155_keep47serveguests_47_003.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "da29155_keep47serveguests_47_003",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/island/29000_ambient/da29155_keep47serveguests_47_003.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/island/29000_ambient/da29155_keep47serveguests_47_003.animset].pc_animset",
+		"languages": {
+			"en": "And for you?"
+		}
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/stoned47/dialogue/npc_proximity.sweetdialog?/47_slappers_47_about2slap_agent47_agent47_006.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "47_slappers_47_about2slap_agent47_agent47_006",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/ai/agent47/47_slappers_47_about2slap_agent47_agent47_006.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/ai/agent47/47_slappers_47_about2slap_agent47_agent47_006.animset].pc_animset",
+		"languages": {
+			"en": "How are ya"
+		}
+	}
+}

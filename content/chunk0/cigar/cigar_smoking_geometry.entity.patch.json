@@ -1,0 +1,48 @@
+{
+	"tempHash": "0077EB5F22DA4439",
+	"tbluHash": "0038CB9C936D13F9",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"cd3d82fe7513706e",
+				{
+					"SetFactory": "[assembly:/templates/aspectdummy.aspect]([modules:/zentity.class].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"cd3d82fe7513706e",
+				{
+					"SetBlueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zentity.class].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"cd3d82fe7513706e",
+				{
+					"AddProperty": [
+						"m_bCameraObstacle",
+						{ "type": "bool", "value": false }
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"cd3d82fe7513706e",
+				{
+					"AddPropertyAliasConnection": [
+						"Stoned47_TobaccoVisible",
+						{
+							"originalProperty": "m_bVisible",
+							"originalEntity": "54744a66be4eac30"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

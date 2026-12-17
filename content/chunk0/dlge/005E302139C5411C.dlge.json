@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/colombia/23000_hippo/23000_story/dr23164_backpacker47sicariowalkchatter2.sweetdialog?/dr23164_backpacker47sicariowalkchatter2_47_001.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr23164_backpacker47sicariowalkchatter2_47_001",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/colombia/23000_hippo/23000_story/dr23164_backpacker47sicariowalkchatter2_47_001.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/colombia/23000_hippo/23000_story/dr23164_backpacker47sicariowalkchatter2_47_001.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\I do what it takes to get what I need.",
+			"fr": "//(0,30)\\\\Je suis prêt à tout pour arriver à mes fins.",
+			"it": "//(0,3.812883)\\\\Faccio tutto quello che serve per arrivare dove devo.",
+			"de": "//(0,1.049)\\\\Ich tue alles, was nötig ist,//(1.049,5.277178)\\\\um dort hinzukommen, wo ich hinmuss.",
+			"es": "//(0,1.554961)\\\\Hago lo que sea necesario para alcanzar mis//(1.554961,2.554961)\\\\objetivos.",
+			"ru": "//(0,30)\\\\Я готов на все, чтобы попасть туда, куда нужно.",
+			"cn": "//(0,30)\\\\我可以为了达到目的不择手段。",
+			"tc": "//(0,30)\\\\我可以為了達到目的不擇手段。",
+			"jp": "//(0,30)\\\\目的を達成するためにはなんでもやるさ。"
+		}
+	}
+}

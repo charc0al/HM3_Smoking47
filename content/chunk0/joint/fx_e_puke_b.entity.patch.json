@@ -1,0 +1,91 @@
+{
+	"tempHash": "00F3043B24D02063",
+	"tbluHash": "009793BCBB9FA394",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"429af7e07c2238d8"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"8fc27591c37953ed"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"52dbc38008d4905a"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"f69105041fda3151"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"39056db11b56f969"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"f577c2fdccec9d7e"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"b3ebea6f9964d241",
+				{
+					"AddInputCopyConnection": [
+						"Smoking47_StopEmeticVomit",
+						"Deactivate",
+						"c3322b194dda0b62"
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

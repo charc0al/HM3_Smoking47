@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40255_oppchefingramtalks0247.sweetdialog?/dr40255_oppchefingramtalks0247_47_001.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr40255_oppchefingramtalks0247_47_001",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/golden/gecko/40000_story/dr40255_oppchefingramtalks0247_47_001.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/golden/gecko/40000_story/dr40255_oppchefingramtalks0247_47_001.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\You have to do, what you have to do.",
+			"fr": "//(0,30)\\\\On ne fait pas toujours ce qu'on veut.",
+			"it": "//(0,30)\\\\Bisogna fare ciò che serve.",
+			"de": "//(0,30)\\\\Man muss tun, was man tun muss.",
+			"es": "//(0,30)\\\\A veces hay que hacer lo que toca.",
+			"ru": "//(0,30)\\\\Раз надо, значит надо.",
+			"cn": "//(0,30)\\\\无论做什么，都一定要做好。",
+			"tc": "//(0,30)\\\\你該做什麼，就去做什麼。",
+			"jp": "//(0,30)\\\\やるべきことをやるまでです。"
+		}
+	}
+}

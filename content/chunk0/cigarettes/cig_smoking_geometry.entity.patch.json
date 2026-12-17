@@ -1,0 +1,48 @@
+{
+	"tempHash": "000FB40BF6F35C00",
+	"tbluHash": "00A5B1B0E48B5A67",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"6dba0705b6ff8f51",
+				{
+					"SetFactory": "[assembly:/templates/aspectdummy.aspect]([modules:/zentity.class].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entitytype"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"6dba0705b6ff8f51",
+				{
+					"SetBlueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zentity.class].entitytype,[modules:/zdisablecameracollisionaspect.class].entitytype).pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"6dba0705b6ff8f51",
+				{
+					"AddProperty": [
+						"m_bCameraObstacle",
+						{ "type": "bool", "value": false }
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"6dba0705b6ff8f51",
+				{
+					"AddPropertyAliasConnection": [
+						"Stoned47_TobaccoVisible",
+						{
+							"originalProperty": "m_bVisible",
+							"originalEntity": "2b556fd857fb1c16"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

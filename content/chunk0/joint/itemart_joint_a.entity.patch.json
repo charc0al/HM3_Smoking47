@@ -1,0 +1,205 @@
+{
+	"tempHash": "003C02EF43F8CE15",
+	"tbluHash": "00489EB70E71D087",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"adcc0e7738ea1cb7",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.1093074978245076,
+								"y": 30.664948695351388,
+								"z": -90.28222888112752
+							},
+							"position": {
+								"x": 0,
+								"y": -0.11025450378656387,
+								"z": -0.003000000142492354
+							},
+							"scale": {
+								"x": 0.999999461167442,
+								"y": 0.9999996459174408,
+								"z": 1.0000003513272224
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"1ac21d98f81838c0",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_fSpeed",
+						"value": 0.0021749999723397195
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"305d0e02a776682f",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_PrimitiveScale",
+						"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddInputCopyConnection": [
+						"Stoned47_TipLightOn",
+						"MakeVisible",
+						"1631e4ca165f1ecb"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddInputCopyConnection": [
+						"Stoned47_TipLightOn",
+						"DiffusePower",
+						{
+							"ref": "1631e4ca165f1ecb",
+							"value": { "type": "float32", "value": 0.15 }
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddInputCopyConnection": [
+						"Stoned47_TipLightOff",
+						"MakeInvisible",
+						"1631e4ca165f1ecb"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddInputCopyConnection": [
+						"Stoned47_TipLightOff",
+						"DiffusePower",
+						{
+							"ref": "1631e4ca165f1ecb",
+							"value": { "type": "float32", "value": 0 }
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddInputCopyConnection": [
+						"Stoned47_StopInhale",
+						"Stop",
+						"f5073c92be685b53"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddPropertyAliasConnection": [
+						"Stoned47_NativeTipEmissionRate",
+						{
+							"originalProperty": "m_fParticlesPerSecond",
+							"originalEntity": "c70d60e77900eeca"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddPropertyAliasConnection": [
+						"Stoned47_NativeTipEmissionRate",
+						{
+							"originalProperty": "m_fParticlesPerSecondMax",
+							"originalEntity": "c70d60e77900eeca"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"AddPropertyAliasConnection": [
+						"Stoned47_IgnitionGlowVisible",
+						{
+							"originalProperty": "m_bVisible",
+							"originalEntity": "1631e4ca165f1ecb"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"5a2a435dcef54d2a",
+				{
+					"SetExposedEntity": [
+						"BurningTip",
+						{
+							"isArray": false,
+							"refersTo": ["c70d60e77900eeca"]
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"744a00bca661a185",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.1093074978245076,
+								"y": 30.664948695351388,
+								"z": -90.28222888112752
+							},
+							"position": {
+								"x": 0,
+								"y": -0.0031094999285414815,
+								"z": -0.003000000142492354
+							},
+							"scale": {
+								"x": 0.999999461167442,
+								"y": 0.9999996459174408,
+								"z": 1.0000003513272224
+							}
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

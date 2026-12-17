@@ -1,0 +1,18 @@
+{
+	"tempHash": "00DC692646C00776",
+	"tbluHash": "00C0F37BA20637F7",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"f56384c22abc7c9b",
+				{
+					"AddProperty": [
+						"Smoking_IsLilithDevereux",
+						{ "type": "bool", "value": true }
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

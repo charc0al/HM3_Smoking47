@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/italy/12250_white_spider/12250_ebola/12250_story/dr12297_47_request_target_enterfirst.sweetdialog?/dr12297_47_request_target_enterfirst_47_ws_001.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr12297_47_request_target_enterfirst_47_ws_001",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/italy/12250_white_spider/12250_ebola/12250_story/dr12297_47_request_target_enterfirst_47_ws_001.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/italy/12250_white_spider/12250_ebola/12250_story/dr12297_47_request_target_enterfirst_47_ws_001.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\After you.",
+			"fr": "//(0,30)\\\\Après vous.",
+			"it": "//(0,30)\\\\Dopo di te.",
+			"de": "//(0,30)\\\\Nach dir.",
+			"es": "//(0,30)\\\\Después de ti.",
+			"ru": "//(0,30)\\\\После вас.",
+			"cn": "//(0,30)\\\\你先请。",
+			"tc": "//(0,30)\\\\你先請。",
+			"jp": "//(0,30)\\\\どうぞ。"
+		}
+	}
+}

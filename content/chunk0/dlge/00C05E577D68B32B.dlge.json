@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/edgy/grasssnake/42600_story/dr42611_47reacts.sweetdialog?/dr42611_47reacts_47_001.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr42611_47reacts_47_001",
+		"soundtag": "In-world_Mission_Important",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/edgy/grasssnake/42600_story/dr42611_47reacts_47_001.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/edgy/grasssnake/42600_story/dr42611_47reacts_47_001.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\People talk too much.",
+			"fr": "//(0,30)\\\\Les gens parlent trop.",
+			"it": "//(0,30)\\\\Basta con le chiacchiere.",
+			"de": "//(0,30)\\\\Die Leute reden zu viel.",
+			"es": "//(0,30)\\\\La gente habla demasiado.",
+			"ru": "//(0,30)\\\\Люди говорят слишком много.",
+			"cn": "//(0,30)\\\\废话就免了吧。",
+			"tc": "//(0,30)\\\\大家廢話真多。",
+			"jp": "//(0,30)\\\\ムダ話が多すぎる。"
+		}
+	}
+}

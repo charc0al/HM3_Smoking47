@@ -1,0 +1,26 @@
+{
+  "ac1f44ac-0542-4e3e-9805-81ceeb499804": {
+    "ThrowType": "THROW_NORMAL",
+    "MainAnimSetType": "EAST_SMALLOBJ",
+    "HarmlessImpact": true,
+    "EnablePickUpOnThrowRelease": true,
+    "IsCoin": true,
+    "AIPerceptibleOnRelease": true,
+    "EnablePickUpOnRelease": true,
+    "EnablePickUpOnSpawn": true,
+    "PlaceableType": "PLACEABLE_SLEEP_PHYSICS",
+    "InventoryCategoryIcon": "evergreen_kill_method_accident_burn"
+  },
+  "15653552-ae76-4a41-87cc-48e6e3f7bfec": {
+    "ThrowType": "THROW_NORMAL",
+    "MainAnimSetType": "EAST_SMALLOBJ",
+    "HarmlessImpact": true,
+    "EnablePickUpOnThrowRelease": true,
+    "IsCoin": true,
+    "AIPerceptibleOnRelease": true,
+    "EnablePickUpOnRelease": true,
+    "EnablePickUpOnSpawn": true,
+    "PlaceableType": "PLACEABLE_SLEEP_PHYSICS",
+    "InventoryCategoryIcon": "evergreen_kill_method_accident_burn"
+  }
+}

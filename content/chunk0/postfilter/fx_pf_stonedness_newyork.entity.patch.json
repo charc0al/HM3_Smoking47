@@ -1,0 +1,2729 @@
+{
+	"tempHash": "00AAD0F7BF22DE8E",
+	"tbluHash": "0032666550C86A67",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"9d65a44bef250771",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_blendGraphRoot",
+						"value": "cafe67874609f762"
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"9d65a44bef250771",
+				{ "SetPropertyPostInit": ["m_blendGraphRoot", true] }
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb4bd7548b2e3",
+				{
+					"parent": "78d19a084a9a8f8f",
+					"name": "WeedFilter",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+					"properties": {
+						"m_input0": {
+							"type": "SEntityTemplateReference",
+							"value": "e59982e4ebf77914"
+						}
+					},
+					"propertyAliases": {
+						"m_input0": [
+							{
+								"originalProperty": "m_input0",
+								"originalEntity": "cafe9f8fc4efb86c"
+							}
+						]
+					},
+					"exposedInterfaces": {
+						"ZPostfilterBlendEntity": "cafe9f8fc4efb86c",
+						"ZPostfilterGraphBaseNode": "cafe9f8fc4efb86c"
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8ece207a5aee",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "PostFilterSource_Weed",
+					"factory": "[modules:/zpostfiltersourceentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpostfiltersourceentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9f8fc4efb86c",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "PostFilterBlend_WeedOverScene",
+					"factory": "[modules:/zpostfilterblendentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpostfilterblendentity.class].pc_entityblueprint",
+					"properties": {
+						"m_input1": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe8ece207a5aee"
+						},
+						"m_bEnableBlendMask": {
+							"type": "bool",
+							"value": true
+						},
+						"m_input0": {
+							"type": "SEntityTemplateReference",
+							"value": "e59982e4ebf77914"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe88166ee72a37",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "PostFilterLayer_Weed",
+					"factory": "[modules:/zpostfilterlayerentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpostfilterlayerentity.class].pc_entityblueprint",
+					"properties": {
+						"m_postfilterGraphNode": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe8ece207a5aee"
+						},
+						"m_fBlendInDuration": {
+							"type": "float32",
+							"value": 1
+						},
+						"m_fBlendSustainDuration": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fBlendOutDuration": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"m_blendNode": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe9f8fc4efb86c",
+							"postInit": true
+						},
+						"m_parametersEntity": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe1b2f60a15d9a",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe1b2f60a15d9a",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "RenderPostFilterParameters_Weed",
+					"factory": "[modules:/zrenderpostfilterparametersentity.class].pc_entitytype",
+					"blueprint": "[modules:/zrenderpostfilterparametersentity.class].pc_entityblueprint",
+					"properties": {
+						"m_bGaussianBlurEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bColorCorrectionEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bFogEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bFogGlobal": { "type": "bool", "value": false },
+						"m_fLabsDofAnamorphic": {
+							"type": "float32",
+							"value": 4
+						},
+						"m_bSSAOEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bRadialBlurEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bDepthOfFieldEnabled": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bDistortionBarrelEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bDistortionWobbleEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bHDRLensFlareEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bHDRGlareEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bVignetteEnabled": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fDepthOfFieldFocusStart": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fDepthOfFieldFocusEnd": {
+							"type": "float32",
+							"value": 5
+						},
+						"m_fDepthOfFieldFocalFadeNear": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fDepthOfFieldFocalFadeFar": {
+							"type": "float32",
+							"value": 5
+						},
+						"m_VignetteColor": {
+							"type": "SColorRGB",
+							"value": "#ccffcc"
+						},
+						"m_fVignetteStrength": {
+							"type": "float32",
+							"value": 1
+						},
+						"m_eHDRToneMapType": {
+							"type": "ZRenderPostfilterParametersEntity.EHDRToneMapType",
+							"value": "eFilmicRGB"
+						},
+						"m_bNoiseEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fNoiseIntensity": {
+							"type": "float32",
+							"value": 0.20000000298023224
+						},
+						"m_bHDREnabled": { "type": "bool", "value": true },
+						"m_fVignetteGradientLightSize": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"m_fVignetteGradientLightStrength": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_bForegroundBlur": {
+							"type": "bool",
+							"value": false
+						},
+						"m_eBlurQuality": {
+							"type": "ZRenderPostfilterParametersEntity.EDOFBlurType",
+							"value": "eHighRezLensBlur"
+						},
+						"m_nParameterId": { "type": "int32", "value": -1 },
+						"m_fHDRBloomFalloff": {
+							"type": "float32",
+							"value": 0.10000000149011612
+						},
+						"m_vVignetteGradientLightColor": {
+							"type": "SColorRGB",
+							"value": "#ffffff"
+						},
+						"m_bDepthOfFieldUseNew": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fLensBlur": { "type": "float32", "value": 1.3 },
+						"m_fDepthOfFieldFocalDistance": {
+							"type": "float32",
+							"value": 2
+						},
+						"m_fDepthOfFieldAperture": {
+							"type": "float32",
+							"value": 0.1
+						},
+						"m_fHDRBloomScale": {
+							"type": "float32",
+							"value": 3
+						},
+						"m_fGaussianBlurriness": {
+							"type": "float32",
+							"value": 0.05000000074505806
+						},
+						"m_fHDRBrightPassThreshold": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"m_fHDRBrightPassMaxPercentage": {
+							"type": "float32",
+							"value": 70
+						},
+						"m_HDRColorTint": {
+							"type": "SColorRGB",
+							"value": "#ccffcc"
+						},
+						"m_fDistortionBarrelScale": {
+							"type": "float32",
+							"value": 1
+						},
+						"m_bDoubleVisionEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_vDistortionWobbleWaveLength": {
+							"type": "SVector2",
+							"value": {
+								"x": 0.019999999552965164,
+								"y": 0.019999999552965164
+							}
+						},
+						"m_bSpatialBlurEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fHDRExposureMeteringSize": {
+							"type": "float32",
+							"value": 0.10000000149011612
+						},
+						"m_fVignetteMin": {
+							"type": "float32",
+							"value": 0.3
+						},
+						"m_fVignetteMax": {
+							"type": "float32",
+							"value": 1.4142
+						},
+						"m_fDepthOfFieldBlurriness": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe42688dfd8702",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "ValueBool_IsWeedFilterActive",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5e7da1351d61",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "ValueBool_Poll_BlendInIfInactive",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rValueEntity": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe42688dfd8702"
+						}
+					},
+					"events": {
+						"PollFalse": {
+							"BlendIn": ["cafe88166ee72a37"],
+							"SetTrue": ["cafe42688dfd8702"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9ef19db12190",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "EVR_FilterLevel",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_int32.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_int32.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6a46e1681dcf",
+							"postInit": true
+						}
+					},
+					"events": {
+						"EventReceived": {
+							"TriggerIndex": ["cafee01e6041c361"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6a46e1681dcf",
+				{
+					"parent": "cafe9ef19db12190",
+					"name": "Token_FilterLevel",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_FilterLevel"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeec16802beb9c",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel0",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "SetFalse": ["cafe42688dfd8702"] },
+						"Out03": {
+							"BlendOut": [
+								"cafe88166ee72a37",
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5756b911516e",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel1",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe6989c7e61488"] },
+						"Out04": {
+							"In": ["cafe6448ee303bf0"],
+							"BlendIn": ["cafe0dc99acf5628"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed7e2ff503dd9",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel2",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.61
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafe3e18576f8466"],
+							"BlendIn": ["cafe9bac9e3faaac"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5b5b6d128b9a",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel3",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.66
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafe516c824d943f"],
+							"BlendIn": ["cafef3b55b8f53f3"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6d362842b5b1",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel4",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.71
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafe5e02ef52ea49"],
+							"BlendIn": ["cafed1bdfcd9e15d"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3159e5358df2",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel5",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.77
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafee91dbe625d1b"],
+							"BlendIn": ["cafeb1b8b21d0b66"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe09cb4ce217eb",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel6",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.83
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafe8e0c9d5006f2"],
+							"BlendIn": ["cafe4577211c78cd"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe7f7221dee17d",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel7",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.88
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafea98a9fffbfda"],
+							"BlendIn": ["cafe350aeeca57f2"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe649235ad2623",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel8",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.94
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafe990de8113ada"],
+							"BlendIn": ["cafe87fe102a7ec7"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0af306cfed6c",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "SignalFork_Void_ApplyLevel9",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "In": ["cafe3eda45ec1a76"] },
+						"Out02": { "Poll": ["cafe5e7da1351d61"] },
+						"Out03": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 1
+									}
+								}
+							]
+						},
+						"Out04": {
+							"In": ["cafe0e31cc5149d3"],
+							"BlendIn": ["cafe30d8cec235e6"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed535deb6f18f",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "HM5PropertyValue_SColorRGB_WeedFilterTint",
+					"factory": "[modules:/zhm5propertyvalueentity_scolorrgb.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5propertyvalueentity_scolorrgb.class].pc_entityblueprint",
+					"properties": {
+						"m_Entity": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe1b2f60a15d9a",
+							"postInit": true
+						},
+						"m_sPropertyName": {
+							"type": "ZString",
+							"value": "m_HDRColorTint"
+						}
+					},
+					"events": {}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6b3563e0353b",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "EVR_StartSlowdownTint",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafecbfd760029f9",
+							"postInit": true
+						}
+					},
+					"events": {
+						"EventReceived": {
+							"Set": [
+								{
+									"ref": "cafed535deb6f18f",
+									"value": {
+										"type": "SColorRGB",
+										"value": {
+											"r": 0.7215686274509804,
+											"g": 1,
+											"b": 0.7215686274509804
+										}
+									}
+								}
+							],
+							"BlendIn": ["cafecd1b538d49ef"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafecbfd760029f9",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "Token_SlowdownTintStart",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_SlowdownTintStart"
+						}
+					},
+					"events": {}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe40ee93bafb7f",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "EVR_EndSlowdownTint",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafef2efce4d8ee3",
+							"postInit": true
+						}
+					},
+					"events": {
+						"EventReceived": {
+							"Set": [
+								{
+									"ref": "cafed535deb6f18f",
+									"value": {
+										"type": "SColorRGB",
+										"value": {
+											"r": 0.8,
+											"g": 1,
+											"b": 0.8
+										}
+									}
+								}
+							],
+							"BlendOut": ["cafecd1b538d49ef"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef2efce4d8ee3",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "Token_SlowdownTintEnd",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_SlowdownTintEnd"
+						}
+					},
+					"events": {}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe67874609f762",
+				{
+					"parent": "78d19a084a9a8f8f",
+					"name": "PassTimeFilter",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+					"properties": {
+						"m_input0": {
+							"type": "SEntityTemplateReference",
+							"value": "cafeb4bd7548b2e3"
+						}
+					},
+					"propertyAliases": {
+						"m_input0": [
+							{
+								"originalProperty": "m_input0",
+								"originalEntity": "cafe62b7a48ee0fa"
+							}
+						]
+					},
+					"exposedInterfaces": {
+						"ZPostfilterBlendEntity": "cafe62b7a48ee0fa",
+						"ZPostfilterGraphBaseNode": "cafe62b7a48ee0fa"
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee1117186f03e",
+				{
+					"parent": "cafe67874609f762",
+					"name": "PostFilterSource_PassTime",
+					"factory": "[modules:/zpostfiltersourceentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpostfiltersourceentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe62b7a48ee0fa",
+				{
+					"parent": "cafe67874609f762",
+					"name": "PostFilterBlend_PassTimeOverWeed",
+					"factory": "[modules:/zpostfilterblendentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpostfilterblendentity.class].pc_entityblueprint",
+					"properties": {
+						"m_input1": {
+							"type": "SEntityTemplateReference",
+							"value": "cafee1117186f03e"
+						},
+						"m_bEnableBlendMask": {
+							"type": "bool",
+							"value": true
+						},
+						"m_input0": {
+							"type": "SEntityTemplateReference",
+							"value": "cafeb4bd7548b2e3"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef66b2267dd63",
+				{
+					"parent": "cafe67874609f762",
+					"name": "PostFilterLayer_PassTime",
+					"factory": "[modules:/zpostfilterlayerentity.class].pc_entitytype",
+					"blueprint": "[modules:/zpostfilterlayerentity.class].pc_entityblueprint",
+					"properties": {
+						"m_postfilterGraphNode": {
+							"type": "SEntityTemplateReference",
+							"value": "cafee1117186f03e"
+						},
+						"m_fBlendInDuration": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fBlendSustainDuration": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fBlendOutDuration": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_blendNode": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe62b7a48ee0fa",
+							"postInit": true
+						},
+						"m_parametersEntity": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe72f3939ab576",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe72f3939ab576",
+				{
+					"parent": "cafe67874609f762",
+					"name": "RenderPostFilterParameters_PassTime",
+					"factory": "[modules:/zrenderpostfilterparametersentity.class].pc_entitytype",
+					"blueprint": "[modules:/zrenderpostfilterparametersentity.class].pc_entityblueprint",
+					"properties": {
+						"m_bGaussianBlurEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bColorCorrectionEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bFogEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bFogGlobal": { "type": "bool", "value": false },
+						"m_fLabsDofAnamorphic": {
+							"type": "float32",
+							"value": 4
+						},
+						"m_bSSAOEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bRadialBlurEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bDepthOfFieldEnabled": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bDistortionBarrelEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bDistortionWobbleEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bHDRLensFlareEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bHDRGlareEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bVignetteEnabled": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fDepthOfFieldFocusStart": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fDepthOfFieldFocusEnd": {
+							"type": "float32",
+							"value": 5
+						},
+						"m_fDepthOfFieldFocalFadeNear": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fDepthOfFieldFocalFadeFar": {
+							"type": "float32",
+							"value": 5
+						},
+						"m_VignetteColor": {
+							"type": "SColorRGB",
+							"value": "#ffcccc"
+						},
+						"m_fVignetteStrength": {
+							"type": "float32",
+							"value": 1
+						},
+						"m_eHDRToneMapType": {
+							"type": "ZRenderPostfilterParametersEntity.EHDRToneMapType",
+							"value": "eFilmicRGB"
+						},
+						"m_bNoiseEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fNoiseIntensity": {
+							"type": "float32",
+							"value": 0.20000000298023224
+						},
+						"m_bHDREnabled": { "type": "bool", "value": true },
+						"m_fVignetteGradientLightSize": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"m_fVignetteGradientLightStrength": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_bForegroundBlur": {
+							"type": "bool",
+							"value": false
+						},
+						"m_eBlurQuality": {
+							"type": "ZRenderPostfilterParametersEntity.EDOFBlurType",
+							"value": "eHighRezLensBlur"
+						},
+						"m_nParameterId": { "type": "int32", "value": -1 },
+						"m_fHDRBloomFalloff": {
+							"type": "float32",
+							"value": 0.10000000149011612
+						},
+						"m_vVignetteGradientLightColor": {
+							"type": "SColorRGB",
+							"value": "#ffffff"
+						},
+						"m_bDepthOfFieldUseNew": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fLensBlur": { "type": "float32", "value": 1.3 },
+						"m_fDepthOfFieldFocalDistance": {
+							"type": "float32",
+							"value": 2
+						},
+						"m_fDepthOfFieldAperture": {
+							"type": "float32",
+							"value": 0.1
+						},
+						"m_fHDRBloomScale": {
+							"type": "float32",
+							"value": 3
+						},
+						"m_fGaussianBlurriness": {
+							"type": "float32",
+							"value": 0.05000000074505806
+						},
+						"m_fHDRBrightPassThreshold": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"m_fHDRBrightPassMaxPercentage": {
+							"type": "float32",
+							"value": 70
+						},
+						"m_HDRColorTint": {
+							"type": "SColorRGB",
+							"value": "#ffcccc"
+						},
+						"m_fDistortionBarrelScale": {
+							"type": "float32",
+							"value": 1
+						},
+						"m_bDoubleVisionEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_vDistortionWobbleWaveLength": {
+							"type": "SVector2",
+							"value": {
+								"x": 0.019999999552965164,
+								"y": 0.019999999552965164
+							}
+						},
+						"m_bSpatialBlurEnabled": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fHDRExposureMeteringSize": {
+							"type": "float32",
+							"value": 0.10000000149011612
+						},
+						"m_fVignetteMin": {
+							"type": "float32",
+							"value": 0.3
+						},
+						"m_fVignetteMax": {
+							"type": "float32",
+							"value": 1.4142
+						},
+						"m_fDepthOfFieldBlurriness": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe72ad7f0e2a9c",
+				{
+					"parent": "cafe67874609f762",
+					"name": "EVR_StartPassTimeFilter",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe0109c903cfdd",
+							"postInit": true
+						}
+					},
+					"events": {
+						"EventReceived": {
+							"BlendIn": ["cafef66b2267dd63"],
+							"BlendWeight": [
+								{
+									"ref": "cafef66b2267dd63",
+									"value": {
+										"type": "float32",
+										"value": 1
+									}
+								}
+							],
+							"In": ["cafe75fdb734a84b"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0109c903cfdd",
+				{
+					"parent": "cafe72ad7f0e2a9c",
+					"name": "Token_PassTimeFilterStart",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_TobaccoPassTimeFilterStart"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe092ae5bbb7ba",
+				{
+					"parent": "cafe67874609f762",
+					"name": "EVR_EndPassTimeFilter",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchannelreceiver_void.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7ce71f47566f",
+							"postInit": true
+						}
+					},
+					"events": {
+						"EventReceived": {
+							"Stop": ["cafe75fdb734a84b"],
+							"BlendWeight": [
+								{
+									"ref": "cafef66b2267dd63",
+									"value": {
+										"type": "float32",
+										"value": 0
+									}
+								}
+							],
+							"BlendOut": ["cafef66b2267dd63"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe7ce71f47566f",
+				{
+					"parent": "cafe092ae5bbb7ba",
+					"name": "Token_PassTimeFilterEnd",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_TobaccoPassTimeFilterEnd"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe75fdb734a84b",
+				{
+					"parent": "cafe67874609f762",
+					"name": "TimerSimple_ReapplyFullWeight",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": { "type": "int32", "value": 1 }
+					},
+					"events": {
+						"Out": {
+							"BlendWeight": [
+								{
+									"ref": "cafef66b2267dd63",
+									"value": {
+										"type": "float32",
+										"value": 1
+									}
+								}
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3eda45ec1a76",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "SignalFork_Void_StopCameraBlendOutTimers",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"properties": {},
+					"events": {
+						"Out01": {
+							"Abort": [
+								"cafe6448ee303bf0",
+								"cafe3e18576f8466",
+								"cafe516c824d943f",
+								"cafe5e02ef52ea49",
+								"cafee91dbe625d1b",
+								"cafe8e0c9d5006f2",
+								"cafea98a9fffbfda",
+								"cafe990de8113ada",
+								"cafe0e31cc5149d3"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2e233ae1801d",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "CameraProfiles",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9bac9e3faaac",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned2",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 4.1
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.49 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 34.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe87fe102a7ec7",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned8",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamOTS",
+								"eCamOTSHigh",
+								"eCamOTSLow",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 1.6
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.43 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 72 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef3b55b8f53f3",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned3",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 3.7
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.48 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 36.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0dc99acf5628",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned1",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 4.41
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.5 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 32.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb1b8b21d0b66",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned5",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 2.5
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.46 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 47.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4577211c78cd",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned6",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamOTS",
+								"eCamOTSHigh",
+								"eCamOTSLow",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 2.3
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.45 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 55.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe350aeeca57f2",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned7",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamOTS",
+								"eCamOTSHigh",
+								"eCamOTSLow",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 1.9
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.44 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 65 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed1bdfcd9e15d",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned4",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamNormalStand"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 3.4
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.47 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 38.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe30d8cec235e6",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_Stoned9",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamAll"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamOTS",
+								"eCamOTSHigh",
+								"eCamOTSLow",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 1.3
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70.0
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30.0
+						},
+						"m_fBlendTime": {
+							"type": "float32",
+							"value": 1.0
+						},
+						"m_fHeight": { "type": "float32", "value": 1.41 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 80.0 },
+						"m_nPriority": { "type": "int32", "value": 3 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3f4e0f687589",
+				{
+					"parent": "cafeb4bd7548b2e3",
+					"name": "ApplyFilterLevels",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe134e626dd650",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "BlendOutTimers",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6448ee303bf0",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel1",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3e18576f8466",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel2",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe516c824d943f",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel3",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe5e02ef52ea49",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel4",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee91dbe625d1b",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel5",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8e0c9d5006f2",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel6",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafea98a9fffbfda",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel7",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe87fe102a7ec7",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe990de8113ada",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel8",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe30d8cec235e6"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0e31cc5149d3",
+				{
+					"parent": "cafe134e626dd650",
+					"name": "TimerSimple_BlendOutForLevel9",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1100
+						}
+					},
+					"events": {
+						"Out": {
+							"BlendOut": [
+								"cafe0dc99acf5628",
+								"cafe9bac9e3faaac",
+								"cafef3b55b8f53f3",
+								"cafed1bdfcd9e15d",
+								"cafeb1b8b21d0b66",
+								"cafe4577211c78cd",
+								"cafe350aeeca57f2",
+								"cafe87fe102a7ec7"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafecd1b538d49ef",
+				{
+					"parent": "cafe2e233ae1801d",
+					"name": "CameraProfile_StonedMax",
+					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
+					"properties": {
+						"m_fRadius": { "type": "float32", "value": 0.35 },
+						"m_eState": {
+							"type": "ECameraState",
+							"value": "eCamAll"
+						},
+						"m_aeStates": {
+							"type": "TArray<ECameraState>",
+							"value": [
+								"eCamSneakStand",
+								"eCamSneakWalk",
+								"eCamSneakRoadyRun",
+								"eCamNormalStand",
+								"eCamNormalWalk",
+								"eCamNormalRun",
+								"eCamLocomotion",
+								"eCamCrowdStand",
+								"eCamCrowdWalk",
+								"eCamCrowdRun",
+								"eCamCrowdSneakStand",
+								"eCamCrowdSneakWalk",
+								"eCamCrowdSneakRoadyRun",
+								"eCamCrowdLocomotion",
+								"eCamDead",
+								"eCamDrag",
+								"eCamSBTag",
+								"eCamSBTagOTS",
+								"eCamCloseCombat",
+								"eCamFiberWire",
+								"eCamWindowPull",
+								"eCamRailPush",
+								"eCamLedgeKick",
+								"eCamLedgePull",
+								"eCamLedgeHang",
+								"eCamLedgeWalk",
+								"eCamLedgeWalkOTS",
+								"eCamCoverLow",
+								"eCamCoverMedium",
+								"eCamCoverHigh",
+								"eCamCoverLowOTS",
+								"eCamCoverHighOTS",
+								"eCamCoverLowScope",
+								"eCamCoverHighScope",
+								"eCamCoverLowTakedownOver",
+								"eCamCoverLowTakedownCorner",
+								"eCamCoverHighTakedownCorner",
+								"eCamTakeDisguise",
+								"eCamOTS",
+								"eCamOTSHigh",
+								"eCamOTSLow",
+								"eCamUnAimedShooting",
+								"eCamUnAimedShootingHigh",
+								"eCamUnAimedShootingLow",
+								"eCamVaultLow",
+								"eCamVaultHigh",
+								"eCamTakedown",
+								"eCamTakedownChair",
+								"eCamContainerAssemble"
+							]
+						},
+						"m_fStickLength": {
+							"type": "float32",
+							"value": 0.5
+						},
+						"m_fCollisionHeight": {
+							"type": "float32",
+							"value": 2.0999999046325684
+						},
+						"m_bUseCollisionHeight": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fPitchMaxOffset": {
+							"type": "float32",
+							"value": 70
+						},
+						"m_fPitchMinOffset": {
+							"type": "float32",
+							"value": -30
+						},
+						"m_fBlendTime": { "type": "float32", "value": 1 },
+						"m_fHeight": { "type": "float32", "value": 1.4 },
+						"m_fCollisionHeightFrom": {
+							"type": "float32",
+							"value": 1.100000023841858
+						},
+						"m_bAimPushOut": { "type": "bool", "value": true },
+						"m_fFOV": { "type": "float32", "value": 95 },
+						"m_nPriority": { "type": "int32", "value": 9 },
+						"m_fProfileBlendTime": {
+							"type": "float32",
+							"value": 1
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6989c7e61488",
+				{
+					"parent": "cafe5756b911516e",
+					"name": "ValueBool_Poll_ApplyLevel1WeightIfActive",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_poll.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rValueEntity": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe42688dfd8702",
+							"postInit": true
+						}
+					},
+					"events": {
+						"PollTrue": { "In": ["cafef67e279a04f5"] },
+						"PollFalse": {
+							"BlendIn": ["cafe88166ee72a37"],
+							"SetTrue": ["cafe42688dfd8702"],
+							"In": ["cafebf6301b544ef"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafebf6301b544ef",
+				{
+					"parent": "cafe5756b911516e",
+					"name": "TimerSimple_DelayLevel1Weight",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 550
+						}
+					},
+					"events": { "Out": { "In": ["cafef67e279a04f5"] } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef67e279a04f5",
+				{
+					"parent": "cafe5756b911516e",
+					"name": "SignalFork_Void_SetLevel1Weight",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"properties": {},
+					"events": {
+						"Out01": {
+							"BlendWeight": [
+								{
+									"ref": "cafe88166ee72a37",
+									"value": {
+										"type": "float32",
+										"value": 0.55
+									}
+								}
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee01e6041c361",
+				{
+					"parent": "cafe3f4e0f687589",
+					"name": "TriggerSwitch_ApplyFilterLevel",
+					"factory": "[modules:/ztriggerswitchentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztriggerswitchentity.class].pc_entityblueprint",
+					"events": {
+						"Value 0": { "In": ["cafeec16802beb9c"] },
+						"Value 1": { "In": ["cafe5756b911516e"] },
+						"Value 2": { "In": ["cafed7e2ff503dd9"] },
+						"Value 3": { "In": ["cafe5b5b6d128b9a"] },
+						"Value 4": { "In": ["cafe6d362842b5b1"] },
+						"Value 5": { "In": ["cafe3159e5358df2"] },
+						"Value 6": { "In": ["cafe09cb4ce217eb"] },
+						"Value 7": { "In": ["cafe7f7221dee17d"] },
+						"Value 8": { "In": ["cafe649235ad2623"] },
+						"Value 9": { "In": ["cafe0af306cfed6c"] }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

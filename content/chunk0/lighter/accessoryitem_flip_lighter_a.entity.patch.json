@@ -1,0 +1,120 @@
+{
+	"tempHash": "00E86609C0C6804A",
+	"tbluHash": "00C141EAB1F418A4",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"e7c44aef672c47c5",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_PrimitiveScale",
+						"value": { "x": 1.2, "y": 1.2, "z": 1.1 }
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddInputCopyConnection": [
+						"TurnOff",
+						"Send",
+						"b329d13056812e48"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddInputCopyConnection": [
+						"TurnOnSilent",
+						"MakeVisible",
+						"e7c44aef672c47c5"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddInputCopyConnection": [
+						"TurnOnSilent",
+						"GetKeyword",
+						"d67bc70456f9331e"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddInputCopyConnection": [
+						"TurnOffSilent",
+						"MakeInvisible",
+						"e7c44aef672c47c5"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddInputCopyConnection": [
+						"TurnOffSilent",
+						"GetKeyword2",
+						"d67bc70456f9331e"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bStrikeSoundEnabled",
+						{
+							"originalProperty": "m_bIsEnabled",
+							"originalEntity": "16d8a476419e8301"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bRemovePhysics",
+						{
+							"originalProperty": "m_bRemovePhysics",
+							"originalEntity": "c4eebf9a9508dd71"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"c0c8c275712a8e65",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bEnableCollision",
+						{
+							"originalProperty": "m_bEnableCollision",
+							"originalEntity": "c4eebf9a9508dd71"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

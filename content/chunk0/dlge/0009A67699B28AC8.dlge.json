@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/evergreen/npcs/ev089_hmreply.sweetdialog?/ev089_hmreply_47_038.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "ev089_hmreply_47_038",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/evergreen/npcs/ev089_hmreply_47_038.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/evergreen/npcs/ev089_hmreply_47_038.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\Really?",
+			"fr": "//(0,30)\\\\Vraiment ?",
+			"it": "//(0,30)\\\\Davvero?",
+			"de": "//(0,30)\\\\Wirklich?",
+			"es": "//(0,30)\\\\¿En serio?",
+			"ru": "//(0,30)\\\\Серьезно?",
+			"cn": "//(0,30)\\\\真的？",
+			"tc": "//(0,30)\\\\真的嗎？",
+			"jp": "//(0,30)\\\\そうなのか？"
+		}
+	}
+}

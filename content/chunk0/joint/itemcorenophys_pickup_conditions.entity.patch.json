@@ -1,0 +1,35 @@
+{
+	"tempHash": "001780C22BAE2B0F",
+	"tbluHash": "0000B8314955A290",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"4830af9ef390301b",
+				{
+					"AddPropertyAliasConnection": [
+						"m_aSmokingPickupConditions",
+						{
+							"originalProperty": "m_ConditionList_Usable",
+							"originalEntity": "40c3c15dcfeff8d9"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"4830af9ef390301b",
+				{
+					"AddPropertyAliasConnection": [
+						"m_aSmokingPickupConditions",
+						{
+							"originalProperty": "m_ConditionList_Visible",
+							"originalEntity": "40c3c15dcfeff8d9"
+						}
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

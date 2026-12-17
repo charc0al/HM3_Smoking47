@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/opulent/34000_elusive/34000_greentini/greentini_story/dt34217_47badcookie.sweetdialog?/dt34217_47badcookie_47_002.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dt34217_47badcookie_47_002",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/opulent/34000_elusive/34000_greentini/greentini_story/dt34217_47badcookie_47_002.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/opulent/34000_elusive/34000_greentini/greentini_story/dt34217_47badcookie_47_002.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\This one’s got a kick to it...",
+			"fr": "//(0,30)\\\\Il a du mordant...",
+			"it": "//(0,30)\\\\Questo ha un certo non so che...",
+			"de": "//(0,30)\\\\Der haut ganz schön rein ...",
+			"es": "//(0,30)\\\\Esta de aquí es fuerte...",
+			"ru": "//(0,30)\\\\А вот это прям сильное...",
+			"cn": "//(0,30)\\\\这块饼干不太一般......",
+			"tc": "//(0,30)\\\\這個有點後勁......",
+			"jp": "//(0,30)\\\\これはパンチが効いている..."
+		}
+	}
+}

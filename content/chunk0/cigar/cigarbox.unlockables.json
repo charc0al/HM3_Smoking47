@@ -1,0 +1,27 @@
+{
+  "ITEM_SMOKING_CIGARBOX": {
+    "Id": "ITEM_SMOKING_CIGARBOX",
+    "Guid": "9488035a-af82-4bbf-91a3-2186f15540a1",
+    "Type": "gear",
+    "Subtype": "evergreen_kill_method_accident_burn",
+    "RMTPrice": -1,
+    "GamePrice": -1,
+    "IsPurchasable": false,
+    "IsPublished": true,
+    "IsDroppable": false,
+    "Capabilities": [],
+    "Qualities": {},
+    "Properties": {
+      "Gameplay": {},
+      "Quality": 4,
+      "Rarity": "common",
+      "IsContainer": false,
+      "LoadoutSlot": "gear",
+      "RepositoryId": "0f901c2c-3bcc-42f8-abc0-1f9b81fcd72f",
+      "RepositoryAssets": [
+        "0f901c2c-3bcc-42f8-abc0-1f9b81fcd72f"
+      ]
+    },
+    "Rarity": "common"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "434eb73c-bdd4-47ed-b1d6-57acc4efc3f7": {
+    "EquipAbility": "EA_EQUIP_IN_HANDS",
+    "HolsterAbility": "eHolsteringAllowed",
+    "GripAnimType": "IGT_Prop_1h_Phone",
+    "CarryAnimSetType": "EAST_SMALLOBJ",
+    "ThrowType": "THROW_KNOCKDOWN_LIGHT",
+    "InventoryCategoryIcon": "evergreen_kill_method_accident_burn"
+  }
+}

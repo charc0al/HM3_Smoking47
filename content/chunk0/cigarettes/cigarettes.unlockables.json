@@ -1,0 +1,27 @@
+{
+  "ITEM_SMOKING_CIGARETTES": {
+    "Id": "ITEM_SMOKING_CIGARETTES",
+    "Guid": "f28bd2af-2838-468a-aa6f-c6d6bd2a3e3c",
+    "Type": "gear",
+    "Subtype": "evergreen_kill_method_accident_burn",
+    "RMTPrice": -1,
+    "GamePrice": -1,
+    "IsPurchasable": false,
+    "IsPublished": true,
+    "IsDroppable": false,
+    "Capabilities": [],
+    "Qualities": {},
+    "Properties": {
+      "Gameplay": {},
+      "Quality": 4,
+      "Rarity": "common",
+      "IsContainer": false,
+      "LoadoutSlot": "gear",
+      "RepositoryId": "434eb73c-bdd4-47ed-b1d6-57acc4efc3f7",
+      "RepositoryAssets": [
+        "434eb73c-bdd4-47ed-b1d6-57acc4efc3f7"
+      ]
+    },
+    "Rarity": "common"
+  }
+}

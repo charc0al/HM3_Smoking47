@@ -1,0 +1,16 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/stoned47/dialogue/completed.sweetdialog?/dt31001_start02_47_002.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dt31001_start02_47_002",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31001_start02_47_002.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31001_start02_47_002.animset].pc_animset",
+		"languages": {
+			"en": "You can count on me for discretion"
+		}
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"tempHash": "000B0BA8CE4D9889",
+	"tbluHash": "00B5ACAFB62060B0",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"442f3ae3fb1deae7",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": 180.0,
+								"y": 80.0,
+								"z": -0.0
+							},
+							"position": { "x": 0.01, "y": 0.0, "z": 0.01 }
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

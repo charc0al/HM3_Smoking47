@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply.sweetdialog?/dr11147_fortunetourist47reply_47_003.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr11147_fortunetourist47reply_47_003",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply_47_003.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply_47_003.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\I see death. And it will happen if you don’t leave now.",
+			"fr": "//(0,1.25)\\\\Je vois la mort.//(1.25,31.25)\\\\Et ça arrivera très vite si vous ne partez pas immédiatement.",
+			"it": "//(0,30)\\\\Vedo la morte... E succederà, se non vai via subito.",
+			"de": "//(0,30)\\\\Ich sehe den Tod ... und er wird Sie holen, wenn Sie nicht sofort gehen.",
+			"es": "//(0,30)\\\\Veo muerte... Y ocurrirá si no se va ya.",
+			"ru": "//(0,30)\\\\Я вижу смерть... она настигнет тебя, если не уйдешь немедленно.",
+			"cn": "//(0,1)\\\\我看见了死亡！//(1,31)\\\\如果你现在不走的话就会变成那样。",
+			"tc": "//(0,30)\\\\我看見了死亡！如果你現在不走的話就會變成那樣。",
+			"jp": "//(0,30)\\\\死が見えます。すぐにここを去らねば現実となるでしょう。"
+		}
+	}
+}

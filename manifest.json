@@ -1,9 +1,806 @@
 {
-	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-	"version": "0.1.0",
-	"id": "YourPreferredAlias.AnIDForTheMod",
-	"name": "Test Mod",
-	"description": "A truly amazing mod",
-	"authors": ["Your Preferred Alias"],
-	"frameworkVersion": "2.25.1"
+  "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
+  "version": "0.3.1",
+  "id": "Charc0al.Smoking",
+  "name": "Smoking",
+  "description": "What was I supposed to do again?",
+  "authors": [
+    "Charc0al"
+  ],
+  "frameworkVersion": "2.25.1",
+  "contentFolders": [
+    "content"
+  ],
+  "localisation": {
+    "english": {
+      "UI_STONED47_ACTION_SMOKE": "Smoke",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Smoking",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Smoking",
+      "UI_STONED47_ACTION_OFFER": "Offer",
+      "UI_STONED47_ACTION_SHARE": "Share",
+      "UI_STONED47_ACTION_GET_STONED": "Get Stoned",
+      "UI_STONED47_ACTION_PASS_TIME": "Pass time",
+      "UI_STONED47_JOINT_NAME": "Joint",
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
+    }
+  },
+  "localisedLines": {
+    "00A31359F7DB6FE6": "UI_STONED47_ACTION_SMOKE",
+    "00F7F9E70A8874F1": "UI_STONED47_ACTION_OFFER",
+    "0072AF254B23A8B6": "UI_STONED47_ACTION_SHARE",
+    "00745058446EC2D6": "UI_STONED47_ACTION_GET_STONED",
+    "006088DA723F86E2": "UI_STONED47_ACTION_PASS_TIME"
+  },
+  "dependencies": [
+    {
+      "runtimeID": "00E86609C0C6804A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C141EAB1F418A4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005DFD27E92D780A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00932F562091E3F2",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00F11D78271FD63F",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00008E31A817CB3F",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E5075C1454BBE4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00EE731D0D1A0887",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B2F35547EC978E",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00ACB4A0DD655B25",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0076B8F0F5B750F1",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "001109F8D350AE04",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00A1A7834E435668",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "004E9AE157193516",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B5CA9634E6FDED",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AF11B7A03FEADF",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FAECDB7DC831CC",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E8C197BCFD6C92",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00A784F5340A6049",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00BF5AAF18819214",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "006A11AC095BFE1F",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00559C8B16F1E29D",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "004D51FBE90B71A4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D094F6C43CA470",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "009A31A61F4456EB",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C681F03704F787",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "004BF5E6B04E86E1",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E5365CBEB1A390",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00A0DEB74400D38F",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00BDAA037ED51E2E",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005F856A0668DAE7",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0021E8EDEA4F03B3",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "009EE272C32505A4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0054C66093315E81",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "008B4148CDCA43E0",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D9E7F20AA3D45D",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E99DAFF7AC3C20",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00F4E44EA8A793E9",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D88E4A53602772",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00287DDADEAC0847",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "008C3E6E31B54AFC",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "002B1BD61116BDD2",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E12058E1A1D89B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0069E598DB98433A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0021A336389FBF41",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0077E29517AB0005",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C25A2E7ED737F4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AF2BEF9C768FEA",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00022B860400B618",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FF02DEBAD38618",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0011586CF51E48A8",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00876FCC6F0B8F02",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "007D26ED034C1973",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0044791FE846261C",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "004D58EE35CBBD44",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0079A7CFA5594F2C",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C9244837F45A1A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00F8480C8DDBD836",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00A91067CA5C40F1",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00378D2FCD99602F",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00F280C2C3568D6A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005B917FAD2136DC",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "003A7E66925729A3",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00524C18C47CDF45",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C972503233690B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005D975978106623",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00498604C879DC0B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B96D08342FF620",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005B9907AF4E1E07",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B011AC1E8D5A99",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0078959F8D5E9291",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00F9F9CBAB4F7091",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00570CD6F4B93625",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D887F60FE69578",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0009AF5CA41614F0",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C56941239F6EA0",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00649908CDEF77D5",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B61CCEA673358C",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AC343A5ED370F0",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0079D5104EA6E5E8",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0052642DA796EA93",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0045F3B22688DCE1",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B0EC3E5A3FA48B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "007512F44AB429DA",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B80DAFFE79BF2A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00866608BD8FD4D1",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0080C231B74AB599",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "009B9919B93E8215",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B1F7DBA8F51EEE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00419703C1A51CFC",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D41477E0848CE8",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FA48D6F79652F3",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AD79B6514CD5B2",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FB4A4812C815AE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E563320F377C74",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00094359522478AE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00CCB35FDBC5F52E",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B04A3BBD04156B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "006065CAE5B0B2B4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C7DC4524DCAF31",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "001CB0A6132AC707",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FC88C45D81B1E7",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D8B5BD3FEB1485",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00869D803A3472BE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "007984F8943C6F17",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C230B35DE64840",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00862D4EB7E93CB4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00441E5079B09991",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AA3069B0383759",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0018CD02310E84CE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "004A75993BE3A851",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D94F954259E926",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FB1B364A90699D",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "009E25627CB33203",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00BCEC397930193F",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0097BBFF8685E899",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0031D9A429E6BD2A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "000569225F81F1BE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AA2F8A745D792C",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "008D964E04D1B665",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "003BEB04A94B4D5B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D25AA35F923294",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0014B77374EA6374",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "005FAE4C4DC4C1A3",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "0028C8BC76AB8C27",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "0040C864183C4869",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "007B96AF8AB536CC",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "00A7688FB2E66343",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "008E3FE90DED5E3E",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "00A3E8CFE6986C7F",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "00183E6DDA0D9A57",
+      "toChunk": 0,
+      "portFromChunk1": true
+    },
+    {
+      "runtimeID": "0090FAB03C9A2DD6",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "001B631465742FBD",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005475B008713309",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00936F9ED02C4FF7",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "002FFB44699F2BE2",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005AAC949778A699",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "009989D74CEB10E3",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00DE9E01F9A5F1F0",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00DB9E93FE2AAA6B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00295BEE68BF7E94",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00A219A90E331740",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B77F136F44C272",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "003077F488090F01",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00991774CAFE8C19",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0076EC700CAC4700",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "002224EFEA835F08",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "004D9E2CBAA38188",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "008A8C6EBB5FAE36",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00EA3680D9E98C35",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00307C9BAC7C0AA2",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00119EF710C40277",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00600C83B12AFB81",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "005B72FE807199F6",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00162275FE91EC58",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D8A4D00ED9A473",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00EDDF71B60509EC",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00AF6793398B90AE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "007647EB6E64A570",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00029FA9D2F46A07",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0002B54F531368AC",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0029EB23B0ED434B",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "002A52F60D3D5969",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "002BBB9922B63185",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00520DFEF9062003",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0053190A5460F30C",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "006E28D665830B6E",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0071A5BCBB426D57",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00735468D4DECC35",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "007812AFDE0B7DBE",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0080648F19DEA3B6",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "0083034FD0AC20B8",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "008D26C3A1002172",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "008D8E8C4783F481",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00951D7B1423715A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00A7873BF4546829",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B360B7B700DAF3",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00B8366104515F16",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00BD2651B2533765",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C3D04E292DC7EF",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00C5FDA06238931A",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00CA20C15744ACBA",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D164343A5D7DE4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D703F9962CC259",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E8F31B2BC9CE2D",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00E9A8276C6B42D4",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00F2542E04AE89E1",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FD1B655FD5BBC2",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00FFF0C9A88F51A3",
+      "toChunk": 0
+    },
+    {
+      "runtimeID": "00D4B61B36083A6D",
+      "toChunk": 0
+    }
+  ],
+  "updateCheck": "https://github.com/charc0al/HM3_Smoking/releases/latest/download/updates.json"
 }

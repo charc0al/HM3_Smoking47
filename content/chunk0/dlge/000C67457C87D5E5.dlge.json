@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/edgy/fox/42000_story/dr42378_opdrug47push01.sweetdialog?/dr42378_opdrug47push01_47_004.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr42378_opdrug47push01_47_004",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/edgy/fox/42000_story/dr42378_opdrug47push01_47_004.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/edgy/fox/42000_story/dr42378_opdrug47push01_47_004.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\You want to buy some? Take some?",
+			"fr": "//(0,30)\\\\Tu veux acheter ? Consommer ?",
+			"it": "//(0,30)\\\\Vuoi comprare qualcosa? Ne vuoi un po'?",
+			"de": "//(0,30)\\\\Du willst was kaufen? Was nehmen?",
+			"es": "//(0,30)\\\\¿Quieres comprar? ¿Tomar un poco?",
+			"ru": "//(0,30)\\\\Не хочешь чего-нибудь принять? Я продаю.",
+			"cn": "//(0,30)\\\\要来点货吗？来吸点吗？",
+			"tc": "//(0,30)\\\\想要買點東西，吸點什麼嗎？",
+			"jp": "//(0,30)\\\\買うか？やるか？"
+		}
+	}
+}

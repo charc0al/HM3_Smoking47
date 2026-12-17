@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/italy/7000_mamba/7000_story/dr7242_47photolook.sweetdialog?/dr7242_47photolook_47_003.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr7242_47photolook_47_003",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/italy/7000_mamba/7000_story/dr7242_47photolook_47_003.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/italy/7000_mamba/7000_story/dr7242_47photolook_47_003.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\I love it.",
+			"fr": "//(0,30)\\\\Parfait, c'est bon.",
+			"it": "//(0,30)\\\\Mi piace. Funziona...",
+			"de": "//(0,30)\\\\Großartig. So bleiben.",
+			"es": "//(0,30)\\\\Me encanta.",
+			"ru": "//(0,30)\\\\Потрясающе.",
+			"cn": "//(0,30)\\\\太棒了。",
+			"tc": "//(0,30)\\\\太棒了。",
+			"jp": "//(0,30)\\\\最高です。"
+		}
+	}
+}

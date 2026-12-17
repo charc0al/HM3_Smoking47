@@ -1,0 +1,200 @@
+{
+	"tempHash": "00E603E333081EAB",
+	"tbluHash": "0003D7A63631A404",
+	"rootEntity": "cafee98749045e2f",
+	"entities": {
+		"cafee93fc9778994": {
+			"parent": "cafee98749045e2f",
+			"name": "FxPbSmokeLoop_ParticleAppearance",
+			"factory": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke_loop.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke_loop.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_ParticleColorRangeEnd": {
+					"type": "SColorRGB",
+					"value": "#d4d4d4"
+				},
+				"m_ParticleColorRangeStart": {
+					"type": "SColorRGB",
+					"value": "#d4d4d4"
+				},
+				"m_fTimeToLiveSecondsMin": {
+					"type": "float32",
+					"value": 2.5
+				},
+				"m_fTimeToLiveSecondsMax": {
+					"type": "float32",
+					"value": 4
+				},
+				"m_fParticleSizeMin": { "type": "float32", "value": 1 },
+				"m_fParticleSizeMax": { "type": "float32", "value": 2 },
+				"m_bRandomFlipU": { "type": "bool", "value": true },
+				"m_bRandomFlipV": { "type": "bool", "value": false },
+				"m_bRandomRotation": { "type": "bool", "value": false },
+				"m_fMotionStretchFactor": {
+					"type": "float32",
+					"value": 4
+				},
+				"m_bMultiTrack": { "type": "bool", "value": false },
+				"m_nMultiTrackCount": { "type": "int32", "value": 1 },
+				"m_nMultiTrackLength": { "type": "int32", "value": 1 },
+				"SizeAddMax": { "type": "float32", "value": 0 },
+				"SizeAddMin": { "type": "float32", "value": 10 },
+				"AnimCurve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, 0, 1, 0],
+							[1, 1, 0, 0, 0, 0, 0, 1]
+						]
+					}
+				},
+				"m_ePivotLocation": {
+					"type": "EParticleSpritePivotLocation",
+					"value": "BOTTOM_PIVOT"
+				},
+				"m_vGravity": {
+					"type": "SVector3",
+					"value": { "x": 0, "y": 0, "z": 0 }
+				},
+				"m_fFriction": { "type": "float32", "value": 400 },
+				"m_fRotationSpeedMax": {
+					"type": "float32",
+					"value": 0.009999999776482582
+				},
+				"m_fRotationSpeedMin": {
+					"type": "float32",
+					"value": -0.009999999776482582
+				},
+				"m_FixedAlpha": { "type": "float32", "value": 0.2 },
+				"m_fAnimationTime": { "type": "float32", "value": 8 },
+				"m_fWindMultiplier": { "type": "float32", "value": 0 },
+				"AlphaCurve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0.5655034184455872, 1, 0, 0,
+								0.21460182964801788, -0.7146018147468567,
+								-4.8090179775077144e-17, 1
+							],
+							[
+								0.782751739025116, 0.5, 0, 0,
+								0.21460182964801788, 0.07079632580280304,
+								-0.7853981852531433, 0.5
+							],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_bSizeDependantFadeDistances": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fCameraFadeNearDistance": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fCameraFadeFarDistance": {
+					"type": "float32",
+					"value": 0.5
+				}
+			}
+		},
+		"cafe3615068667a4": {
+			"parent": "cafee98749045e2f",
+			"name": "FxPrSmokeGenericRollingWispsLoop8x8_Renderer",
+			"factory": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_generic_rolling_wisps_loop_8x8.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_generic_rolling_wisps_loop_8x8.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_fAtlasUpsampleFactor": {
+					"type": "float32",
+					"value": 4
+				},
+				"Translucency": { "type": "float32", "value": 1 }
+			}
+		},
+		"cafe6611bd5ccf35": {
+			"parent": "cafee98749045e2f",
+			"name": "ParticleEmitterPoint_TipSmoke",
+			"factory": "[modules:/zparticleemitterpointentity.class].pc_entitytype",
+			"blueprint": "[modules:/zparticleemitterpointentity.class].pc_entityblueprint",
+			"properties": {
+				"m_ParticleController": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee93fc9778994"
+				},
+				"m_ParticleRender": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3615068667a4"
+				},
+				"m_ParticleShaderParameters": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3615068667a4"
+				},
+				"m_fParticlesPerSecond": {
+					"type": "float32",
+					"value": 16
+				},
+				"m_fSpeedMin": { "type": "float32", "value": 0.4 },
+				"m_fSpeedMax": { "type": "float32", "value": 0.4 },
+				"m_fEmissionCameraProximity": {
+					"type": "float32",
+					"value": 40
+				},
+				"m_fParticlesPerSecondMax": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_fOuterConeAngle": { "type": "float32", "value": 20 },
+				"m_fFixedEmissionCount": { "type": "float32", "value": 0 },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 0, "y": 0, "z": 0 },
+						"rotation": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bEmitterSpaceParticles": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee98749045e2f",
+					"postInit": true
+				}
+			}
+		},
+		"cafee98749045e2f": {
+			"parent": null,
+			"name": "Spatial_JointTipSmoke",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+			"inputCopying": {
+				"Activate": { "Activate": ["cafe6611bd5ccf35"] },
+				"Deactivate": { "Deactivate": ["cafe6611bd5ccf35"] }
+			},
+			"exposedEntities": {
+				"Emitter": {
+					"isArray": false,
+					"refersTo": ["cafe6611bd5ccf35"]
+				},
+				"Controller": {
+					"isArray": false,
+					"refersTo": ["cafee93fc9778994"]
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.1,
+	"extraFactoryDependencies": [],
+	"extraBlueprintDependencies": [],
+	"comments": []
+}

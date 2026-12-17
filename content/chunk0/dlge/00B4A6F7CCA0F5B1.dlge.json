@@ -1,0 +1,24 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/localization/hitman6/conversations/evergreen/npcs/ev089_hmreply.sweetdialog?/ev089_hmreply_47_054.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "ev089_hmreply_47_054",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/evergreen/npcs/ev089_hmreply_47_054.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/evergreen/npcs/ev089_hmreply_47_054.animset].pc_animset",
+		"languages": {
+			"en": "//(0,30)\\\\Mhm.",
+			"fr": "//(0,30)\\\\Mm-mmh.",
+			"it": "//(0,30)\\\\Ah-ha.",
+			"de": "//(0,30)\\\\Mm-hm.",
+			"es": "//(0,30)\\\\Ajá.",
+			"ru": "//(0,30)\\\\Угу.",
+			"cn": "//(0,30)\\\\嗯。",
+			"tc": "//(0,30)\\\\嗯。",
+			"jp": "//(0,30)\\\\ふむ。"
+		}
+	}
+}

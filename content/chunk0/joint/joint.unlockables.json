@@ -1,0 +1,55 @@
+{
+  "ITEM_STONED47_JOINT": {
+    "Id": "ITEM_STONED47_JOINT",
+    "Guid": "0d820827-13c1-4a28-bf69-966308f86ae8",
+    "Type": "gear",
+    "Subtype": "evergreen_kill_method_accident_burn",
+    "RMTPrice": -1,
+    "GamePrice": -1,
+    "IsPurchasable": false,
+    "IsPublished": true,
+    "IsDroppable": false,
+    "Capabilities": [],
+    "Qualities": {},
+    "Properties": {
+      "Gameplay": {},
+      "Quality": 4,
+      "Rarity": "common",
+      "IsContainer": false,
+      "LoadoutSlot": "gear",
+      "RepositoryId": "ac1f44ac-0542-4e3e-9805-81ceeb499804",
+      "RepositoryAssets": [
+        "ac1f44ac-0542-4e3e-9805-81ceeb499804",
+        "ac1f44ac-0542-4e3e-9805-81ceeb499804"
+      ],
+      "Name": "UI_STONED47_JOINT_MK_II_NAME"
+    },
+    "Rarity": "common"
+  },
+  "ITEM_STONED47_JOINT_MK_III": {
+    "Id": "ITEM_STONED47_JOINT_MK_III",
+    "Guid": "5c14bb1c-39df-4d39-9e16-911daec0dbbc",
+    "Type": "gear",
+    "Subtype": "evergreen_kill_method_accident_burn",
+    "RMTPrice": -1,
+    "GamePrice": -1,
+    "IsPurchasable": false,
+    "IsPublished": true,
+    "IsDroppable": false,
+    "Capabilities": [],
+    "Qualities": {},
+    "Properties": {
+      "Gameplay": {},
+      "Quality": 4,
+      "Rarity": "common",
+      "IsContainer": false,
+      "LoadoutSlot": "gear",
+      "RepositoryId": "15653552-ae76-4a41-87cc-48e6e3f7bfec",
+      "RepositoryAssets": [
+        "15653552-ae76-4a41-87cc-48e6e3f7bfec"
+      ],
+      "Name": "UI_STONED47_JOINT_NAME"
+    },
+    "Rarity": "common"
+  }
+}

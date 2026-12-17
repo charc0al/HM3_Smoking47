@@ -1,0 +1,16 @@
+{
+	"$schema": "https://tonytools.win/schemas/dlge.schema.json",
+	"hash": "[assembly:/stoned47/dialogue/npc_proximity.sweetdialog?/dr11147_fortunetourist47reply_47_002.sweetdialogitem].pc_dialogevent",
+	"DITL": "[assembly:/localization/hitman6.sweet].pc_dialogsoundtemplatelist",
+	"CLNG": "[assembly:/localization/hitman6.sweet].pc_cascadinglanguagedependencies",
+	"rootContainer": {
+		"type": "WavFile",
+		"wavName": "dr11147_fortunetourist47reply_47_002",
+		"soundtag": "In-world_Maincharacter",
+		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply_47_002.wav].pc_wes",
+		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply_47_002.animset].pc_animset",
+		"languages": {
+			"en": "Your future is death, any questions?"
+		}
+	}
+}
