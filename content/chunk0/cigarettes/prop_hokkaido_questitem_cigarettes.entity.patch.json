@@ -939,7 +939,7 @@
 						},
 						"m_bHideNonLeftHandItems": {
 							"type": "bool",
-							"value": false
+							"value": true
 						}
 					},
 					"events": {
@@ -1753,7 +1753,7 @@
 						},
 						"m_bHideNonLeftHandItems": {
 							"type": "bool",
-							"value": false
+							"value": true
 						}
 					},
 					"events": {
