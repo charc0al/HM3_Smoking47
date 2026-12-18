@@ -5,4 +5,4 @@ Makes cigarettes, cigars, and joints smokeable. Light up, 47.
 
 ---
 
-`Charc0al.Smoking` v0.2.0, by Charc0al. This README was automatically generated from the mod's manifest.
+`Charc0al.Smoking` v0.3.0, by Charc0al. This README was automatically generated from the mod's manifest.
