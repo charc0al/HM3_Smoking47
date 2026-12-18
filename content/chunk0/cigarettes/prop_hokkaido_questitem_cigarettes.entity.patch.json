@@ -932,10 +932,10 @@
 							"type": "SEntityTemplateReference",
 							"value": null
 						},
-						"m_bHideItems": { "type": "bool", "value": true },
+						"m_bHideItems": { "type": "bool", "value": false },
 						"m_bDropAndPickupLeftHandItem": {
 							"type": "bool",
-							"value": false
+							"value": true
 						},
 						"m_bHideNonLeftHandItems": {
 							"type": "bool",
@@ -1746,7 +1746,7 @@
 							"type": "SEntityTemplateReference",
 							"value": null
 						},
-						"m_bHideItems": { "type": "bool", "value": true },
+						"m_bHideItems": { "type": "bool", "value": false },
 						"m_bDropAndPickupLeftHandItem": {
 							"type": "bool",
 							"value": true

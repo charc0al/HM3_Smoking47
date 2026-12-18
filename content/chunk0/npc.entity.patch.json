@@ -11968,7 +11968,7 @@
 					"properties": {
 						"Delay time (ms)": {
 							"type": "int32",
-							"value": 23600
+							"value": 13700
 						}
 					},
 					"events": {
