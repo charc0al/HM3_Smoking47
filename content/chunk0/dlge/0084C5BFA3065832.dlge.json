@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31001_start02_47_002.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31001_start02_47_002.animset].pc_animset",
 		"languages": {
-			"en": "You can count on me for discretion"
+			"en": "You can count on me for discretion",
+			"fr": "//(0,30)\\\\Je sais rester discret, ne vous en faites pas.",
+			"it": "//(0,30)\\\\Potete contare sulla mia discrezione.",
+			"de": "//(0,30)\\\\Auf meine Diskretion können Sie sich verlassen.",
+			"es": "//(0,30)\\\\Descuida, seré discreto.",
+			"ru": "//(0,30)\\\\Я умею хранить тайны.",
+			"cn": "//(0,30)\\\\保密方面，你大可放心。",
+			"tc": "//(0,30)\\\\保密方面，你大可放心。",
+			"jp": "//(0,30)\\\\守秘義務は必ず守るさ。"
 		}
 	}
 }

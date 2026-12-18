@@ -6847,59 +6847,6 @@
 		},
 		{
 			"AddEntity": [
-				"cafe56d02db7395d",
-				{
-					"parent": "cafeb07161ae86e3",
-					"name": "CameraProfile_AlternateStandZoom",
-					"factory": "[modules:/zhm5gamecamprofileentity.class].pc_entitytype",
-					"blueprint": "[modules:/zhm5gamecamprofileentity.class].pc_entityblueprint",
-					"properties": {
-						"m_fRadius": { "type": "float32", "value": 0.25 },
-						"m_eState": {
-							"type": "ECameraState",
-							"value": "eCamNormalStand"
-						},
-						"m_fStickLength": {
-							"type": "float32",
-							"value": 2.8
-						},
-						"m_fCollisionHeight": {
-							"type": "float32",
-							"value": 2.0
-						},
-						"m_bUseCollisionHeight": {
-							"type": "bool",
-							"value": true
-						},
-						"m_fPitchMaxOffset": {
-							"type": "float32",
-							"value": 70.0
-						},
-						"m_fPitchMinOffset": {
-							"type": "float32",
-							"value": -30.0
-						},
-						"m_fBlendTime": {
-							"type": "float32",
-							"value": 1.0
-						},
-						"m_fHeight": {
-							"type": "float32",
-							"value": 1.399999976158142
-						},
-						"m_fCollisionHeightFrom": {
-							"type": "float32",
-							"value": 1.100000023841858
-						},
-						"m_bAimPushOut": { "type": "bool", "value": true },
-						"m_fFOV": { "type": "float32", "value": 30.0 },
-						"m_nPriority": { "type": "int32", "value": 3 }
-					}
-				}
-			]
-		},
-		{
-			"AddEntity": [
 				"cafed625dd6aa876",
 				{
 					"parent": "cafe305a38cf89fe",

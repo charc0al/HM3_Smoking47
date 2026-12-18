@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/bangkok/4000_elusive/4000_baiju/4300_baiju_story/dr4365_fgt 47greet_47_002.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/bangkok/4000_elusive/4000_baiju/4300_baiju_story/dr4365_fgt 47greet_47_002.animset].pc_animset",
 		"languages": {
-			"en": "I'll make this quick"
+			"en": "I'll make this quick",
+			"fr": "//(0,30)\\\\Je vais faire vite.",
+			"it": "//(0,30)\\\\Farò in fretta.",
+			"de": "//(0,30)\\\\Ich mach’s kurz.",
+			"es": "//(0,30)\\\\Seré breve.",
+			"ru": "//(0,30)\\\\Я быстро.",
+			"cn": "//(0,30)\\\\我会速战速决。",
+			"tc": "//(0,30)\\\\我會速戰速決。",
+			"jp": "//(0,30)\\\\すぐに済ませよう。"
 		}
 	}
 }

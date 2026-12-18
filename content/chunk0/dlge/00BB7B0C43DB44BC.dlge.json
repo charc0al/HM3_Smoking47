@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply_47_002.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/marrakech/11000_python/11000_story/dr11147_fortunetourist47reply_47_002.animset].pc_animset",
 		"languages": {
-			"en": "Your future is death, any questions?"
+			"en": "Your future is death, any questions?",
+			"fr": "//(0,30)\\\\Je ne vois que la mort dans votre avenir. Des questions ?",
+			"it": "//(0,30)\\\\Nel tuo futuro c'è la morte. Domande?",
+			"de": "//(0,30)\\\\Ihre Zukunft ist der Tod. Noch Fragen?",
+			"es": "//(0,30)\\\\Su futuro es la muerte. ¿Alguna pregunta?",
+			"ru": "//(0,30)\\\\Твое будущее — смерть. Вопросы есть?",
+			"cn": "//(0,30)\\\\你的未来就是死亡。有什么疑问吗？",
+			"tc": "//(0,30)\\\\你的未來就是死亡。有什麼疑問嗎？",
+			"jp": "//(0,30)\\\\死が見えます。ほかに質問は？"
 		}
 	}
 }

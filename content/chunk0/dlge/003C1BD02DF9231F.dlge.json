@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/bangkok/4000_elusive/4000_baiju/4300_baiju_story/dr4613_sndrqstfghtwin47_47_003.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/bangkok/4000_elusive/4000_baiju/4300_baiju_story/dr4613_sndrqstfghtwin47_47_003.animset].pc_animset",
 		"languages": {
-			"en": "HAHAHA"
+			"en": "HAHAHA",
+			"fr": "//(0,30)\\\\Ha ha ha !",
+			"it": "//(0,30)\\\\Ah ah ah!",
+			"de": "//(0,30)\\\\Hahaha!",
+			"es": "//(0,30)\\\\¡Ja, ja, ja!",
+			"ru": "//(0,30)\\\\Ха-ха-ха!",
+			"cn": "//(0,30)\\\\哈哈哈！",
+			"tc": "//(0,30)\\\\哈哈哈！",
+			"jp": "//(0,30)\\\\ハハハ！"
 		}
 	}
 }

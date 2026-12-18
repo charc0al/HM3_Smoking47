@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/island/29000_ambient/da29155_keep47serveguests_47_003.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/island/29000_ambient/da29155_keep47serveguests_47_003.animset].pc_animset",
 		"languages": {
-			"en": "And for you?"
+			"en": "And for you?",
+			"fr": "//(0,30)\\\\Et pour vous ?",
+			"it": "//(0,30)\\\\E per lei?",
+			"de": "//(0,30)\\\\Und für Sie?",
+			"es": "//(0,30)\\\\¿Y para usted?",
+			"ru": "//(0,30)\\\\А вам?",
+			"cn": "//(0,30)\\\\您呢？",
+			"tc": "//(0,30)\\\\您呢？",
+			"jp": "//(0,30)\\\\あなたは？"
 		}
 	}
 }

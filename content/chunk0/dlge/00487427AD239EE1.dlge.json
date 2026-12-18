@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/island/29000_ambient/da29155_keep47serveguests_47_004.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/island/29000_ambient/da29155_keep47serveguests_47_004.animset].pc_animset",
 		"languages": {
-			"en": "Refreshments?"
+			"en": "Refreshments?",
+			"fr": "//(0,30)\\\\Un rafraîchissement ?",
+			"it": "//(0,30)\\\\Qualcosa da bere?",
+			"de": "//(0,30)\\\\Eine Erfrischung?",
+			"es": "//(0,30)\\\\¿Algo de beber?",
+			"ru": "//(0,30)\\\\Не хотите освежиться?",
+			"cn": "//(0,30)\\\\来点饮料吗？",
+			"tc": "//(0,30)\\\\來點飲料嗎？",
+			"jp": "//(0,30)\\\\お飲み物はいかがですか？"
 		}
 	}
 }

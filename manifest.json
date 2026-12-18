@@ -25,8 +25,8 @@
     },
     "french": {
       "UI_STONED47_ACTION_SMOKE": "Fumer",
-      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumeur",
-      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumeur",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumer",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumer",
       "UI_STONED47_ACTION_OFFER": "Offrir",
       "UI_STONED47_ACTION_SHARE": "Partager",
       "UI_STONED47_ACTION_GET_STONED": "Se défoncer",
@@ -35,7 +35,7 @@
       "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
     },
     "italian": {
-      "UI_STONED47_ACTION_SMOKE": "Fumo",
+      "UI_STONED47_ACTION_SMOKE": "Fumare",
       "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumo",
       "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Fumo",
       "UI_STONED47_ACTION_OFFER": "Offrire",
@@ -49,7 +49,7 @@
       "UI_STONED47_ACTION_SMOKE": "Rauchen",
       "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Rauchen",
       "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Rauchen",
-      "UI_STONED47_ACTION_OFFER": "Bieten",
+      "UI_STONED47_ACTION_OFFER": "Anbieten",
       "UI_STONED47_ACTION_SHARE": "Teilen",
       "UI_STONED47_ACTION_GET_STONED": "Kiff dich zu",
       "UI_STONED47_ACTION_PASS_TIME": "Zeit vertreiben",
@@ -69,10 +69,10 @@
     },
     "russian": {
       "UI_STONED47_ACTION_SMOKE": "Покурить",
-      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Smoking",
-      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Smoking",
-      "UI_STONED47_ACTION_OFFER": "Offer",
-      "UI_STONED47_ACTION_SHARE": "Share",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Курение",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "Курение",
+      "UI_STONED47_ACTION_OFFER": "Предложить",
+      "UI_STONED47_ACTION_SHARE": "Поделиться",
       "UI_STONED47_ACTION_GET_STONED": "Укуриться",
       "UI_STONED47_ACTION_PASS_TIME": "Коротать время",
       "UI_STONED47_JOINT_NAME": "Косяк",
@@ -90,15 +90,15 @@
       "UI_STONED47_JOINT_MK_II_NAME": "大麻烟卷 Mk II"
     },
     "chineseTraditional": {
-      "UI_STONED47_ACTION_SMOKE": "吸烟",
-      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸烟",
-      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸烟",
+      "UI_STONED47_ACTION_SMOKE": "吸菸",
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸菸",
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": "吸菸",
       "UI_STONED47_ACTION_OFFER": "提供",
       "UI_STONED47_ACTION_SHARE": "分享",
-      "UI_STONED47_ACTION_GET_STONED": "变得恍惚",
-      "UI_STONED47_ACTION_PASS_TIME": "打发时间",
-      "UI_STONED47_JOINT_NAME": "大麻烟卷",
-      "UI_STONED47_JOINT_MK_II_NAME": "大麻烟卷 Mk II"
+      "UI_STONED47_ACTION_GET_STONED": "變得恍惚",
+      "UI_STONED47_ACTION_PASS_TIME": "打發時間",
+      "UI_STONED47_JOINT_NAME": "大麻煙卷",
+      "UI_STONED47_JOINT_MK_II_NAME": "大麻煙卷 Mk II"
     },
     "japanese": {
       "UI_STONED47_ACTION_SMOKE": "吸う",
@@ -107,7 +107,7 @@
       "UI_STONED47_ACTION_OFFER": "オファー",
       "UI_STONED47_ACTION_SHARE": "与える",
       "UI_STONED47_ACTION_GET_STONED": "ハイになる",
-      "UI_STONED47_ACTION_PASS_TIME": "待って",
+      "UI_STONED47_ACTION_PASS_TIME": "時間をつぶす",
       "UI_STONED47_JOINT_NAME": "マリファナタバコ",
       "UI_STONED47_JOINT_MK_II_NAME": "マリファナタバコ Mk II"
     }
@@ -206,10 +206,6 @@
     },
     {
       "runtimeID": "00559C8B16F1E29D",
-      "toChunk": 0
-    },
-    {
-      "runtimeID": "004D51FBE90B71A4",
       "toChunk": 0
     },
     {
@@ -652,14 +648,6 @@
       "runtimeID": "00183E6DDA0D9A57",
       "toChunk": 0,
       "portFromChunk1": true
-    },
-    {
-      "runtimeID": "0090FAB03C9A2DD6",
-      "toChunk": 0
-    },
-    {
-      "runtimeID": "001B631465742FBD",
-      "toChunk": 0
     },
     {
       "runtimeID": "005475B008713309",

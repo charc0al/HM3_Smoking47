@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/island/29000_ambient/da29155_keep47serveguests_47_001.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/island/29000_ambient/da29155_keep47serveguests_47_001.animset].pc_animset",
 		"languages": {
-			"en": "Anything for you?"
+			"en": "Anything for you?",
+			"fr": "//(0,30)\\\\Je vous sers quelque chose ?",
+			"it": "//(0,30)\\\\Gradisce qualcosa?",
+			"de": "//(0,30)\\\\Darf ich Ihnen etwas anbieten?",
+			"es": "//(0,30)\\\\¿Le apetece algo?",
+			"ru": "//(0,30)\\\\Вам что-нибудь предложить?",
+			"cn": "//(0,30)\\\\您要来点什么吗？",
+			"tc": "//(0,30)\\\\您要來點什麼嗎？",
+			"jp": "//(0,30)\\\\何かいかがですか？"
 		}
 	}
 }

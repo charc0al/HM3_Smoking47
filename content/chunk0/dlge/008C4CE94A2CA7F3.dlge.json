@@ -10,7 +10,15 @@
 		"defaultWav": "[assembly:/sound/wwise/originals/voices/english(us)/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31130_podanswrb2borcnobroc_47_005.wav].pc_wes",
 		"defaultFfx": "[assembly:/_pro/facefx/exported_animation/english(us)/newzealand/31000_elusive/31000_shamrock/shamrock_story/dt31130_podanswrb2borcnobroc_47_005.animset].pc_animset",
 		"languages": {
-			"en": "Good luck"
+			"en": "Good luck",
+			"fr": "//(0,30)\\\\Bonne chance.",
+			"it": "//(0,30)\\\\Buona fortuna.",
+			"de": "//(0,30)\\\\Viel Glück.",
+			"es": "//(0,30)\\\\Buena suerte.",
+			"ru": "//(0,30)\\\\Удачи.",
+			"cn": "//(0,30)\\\\祝你好运。",
+			"tc": "//(0,30)\\\\祝你好運。",
+			"jp": "//(0,30)\\\\そうか、せいぜい頑張ることだな。"
 		}
 	}
 }
