@@ -2155,6 +2155,9 @@
 							"value": "86ed890fa30fa1c7",
 							"postInit": true
 						}
+					},
+					"events": {
+						"OnItemChanged": { "In": ["cafee8427de6c752"] }
 					}
 				}
 			]
@@ -2198,10 +2201,27 @@
 						}
 					},
 					"events": {
-						"ItemSpawned": { "SetItem": ["cafe4eee5f10297d"] },
-						"ItemReady": {
-							"PickupIntoHands": ["cafe4eee5f10297d"]
+						"ItemSpawned": { "SetItem": ["cafe4eee5f10297d"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee8427de6c752",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "TimerSimple_PickupAfterBinding",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 100
 						}
+					},
+					"events": {
+						"Out": { "PickupIntoHands": ["cafe4eee5f10297d"] }
 					}
 				}
 			]
