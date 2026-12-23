@@ -17,7 +17,7 @@
       "tooltip": "Adds cigar box by the fireplace, cigarette pack in the garage by the fuse box, and something very nice on the roof :)",
       "group": "Safehouse",
       "type": "checkbox",
-      "enabledByDefault": false,
+      "enabledByDefault": true,
       "contentFolders": [
         "safehouse"
       ],
