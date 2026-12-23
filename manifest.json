@@ -13,6 +13,98 @@
   ],
   "options": [
     {
+      "name": "Smoking items in Freelancer safehouse",
+      "tooltip": "Adds the rooftop rolling table and plants, two cigarette packs, a cigar box and a joint to the Freelancer safehouse.",
+      "group": "Safehouse",
+      "type": "checkbox",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "safehouse"
+      ],
+      "localisation": {
+        "english": {
+          "UI_STONED47_ACTION_ROLL": "Roll"
+        },
+        "french": {
+          "UI_STONED47_ACTION_ROLL": "Rouler"
+        },
+        "italian": {
+          "UI_STONED47_ACTION_ROLL": "Rolla"
+        },
+        "german": {
+          "UI_STONED47_ACTION_ROLL": "Drehen"
+        },
+        "spanish": {
+          "UI_STONED47_ACTION_ROLL": "Liar"
+        },
+        "russian": {
+          "UI_STONED47_ACTION_ROLL": "Скрутить"
+        },
+        "chineseSimplified": {
+          "UI_STONED47_ACTION_ROLL": "卷制"
+        },
+        "chineseTraditional": {
+          "UI_STONED47_ACTION_ROLL": "捲製"
+        },
+        "japanese": {
+          "UI_STONED47_ACTION_ROLL": "巻く"
+        }
+      },
+      "localisedLines": {
+        "00132CB60E10F30A": "UI_STONED47_ACTION_ROLL"
+      },
+      "dependencies": [
+        {
+          "runtimeID": "0054F5121F5446A7",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "0054B9446C790B89",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "0060307DF9AF76E3",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "006DE129D9D1BE4F",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00ABE9F55F04FC26",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00CE020F4DDEF9F8",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00510FE4DE8C5E95",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00243319C346B6A8",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "004D51FBE90B71A4",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00A38AE477B82A0D",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00E66601B026B62D",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "0078C49DC0E9D312",
+          "toChunk": 29
+        }
+      ]
+    },
+    {
       "name": "Freelancer crash fix",
       "tooltip": "Removes two safehouse carpets to prevent intermittent loading crashes in SMFv2. Enable this fix in only one mod if you also use Drunk47.",
       "group": "Safehouse",
@@ -33,8 +125,7 @@
       "UI_STONED47_ACTION_GET_STONED": "Get Stoned",
       "UI_STONED47_ACTION_PASS_TIME": "Pass time",
       "UI_STONED47_JOINT_NAME": "Joint",
-      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II",
-      "UI_STONED47_ACTION_ROLL": "Roll"
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
     },
     "french": {
       "UI_STONED47_ACTION_SMOKE": "Fumer",
@@ -45,8 +136,7 @@
       "UI_STONED47_ACTION_GET_STONED": "Se défoncer",
       "UI_STONED47_ACTION_PASS_TIME": "Passer le temps",
       "UI_STONED47_JOINT_NAME": "Joint",
-      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II",
-      "UI_STONED47_ACTION_ROLL": "Rouler"
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
     },
     "italian": {
       "UI_STONED47_ACTION_SMOKE": "Fumare",
@@ -57,8 +147,7 @@
       "UI_STONED47_ACTION_GET_STONED": "Sballati",
       "UI_STONED47_ACTION_PASS_TIME": "Trascorrere il tempo",
       "UI_STONED47_JOINT_NAME": "Canna di hashish",
-      "UI_STONED47_JOINT_MK_II_NAME": "Canna di hashish Mk II",
-      "UI_STONED47_ACTION_ROLL": "Rolla"
+      "UI_STONED47_JOINT_MK_II_NAME": "Canna di hashish Mk II"
     },
     "german": {
       "UI_STONED47_ACTION_SMOKE": "Rauchen",
@@ -69,8 +158,7 @@
       "UI_STONED47_ACTION_GET_STONED": "Kiff dich zu",
       "UI_STONED47_ACTION_PASS_TIME": "Zeit vertreiben",
       "UI_STONED47_JOINT_NAME": "Joint",
-      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II",
-      "UI_STONED47_ACTION_ROLL": "Drehen"
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
     },
     "spanish": {
       "UI_STONED47_ACTION_SMOKE": "Fumar",
@@ -81,8 +169,7 @@
       "UI_STONED47_ACTION_GET_STONED": "Colocarse",
       "UI_STONED47_ACTION_PASS_TIME": "Pasar el tiempo",
       "UI_STONED47_JOINT_NAME": "Joint",
-      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II",
-      "UI_STONED47_ACTION_ROLL": "Liar"
+      "UI_STONED47_JOINT_MK_II_NAME": "Joint Mk II"
     },
     "russian": {
       "UI_STONED47_ACTION_SMOKE": "Покурить",
@@ -93,8 +180,7 @@
       "UI_STONED47_ACTION_GET_STONED": "Укуриться",
       "UI_STONED47_ACTION_PASS_TIME": "Коротать время",
       "UI_STONED47_JOINT_NAME": "Косяк",
-      "UI_STONED47_JOINT_MK_II_NAME": "Косяк Mk II",
-      "UI_STONED47_ACTION_ROLL": "Скрутить"
+      "UI_STONED47_JOINT_MK_II_NAME": "Косяк Mk II"
     },
     "chineseSimplified": {
       "UI_STONED47_ACTION_SMOKE": "吸烟",
@@ -105,8 +191,7 @@
       "UI_STONED47_ACTION_GET_STONED": "变得恍惚",
       "UI_STONED47_ACTION_PASS_TIME": "打发时间",
       "UI_STONED47_JOINT_NAME": "大麻烟卷",
-      "UI_STONED47_JOINT_MK_II_NAME": "大麻烟卷 Mk II",
-      "UI_STONED47_ACTION_ROLL": "卷制"
+      "UI_STONED47_JOINT_MK_II_NAME": "大麻烟卷 Mk II"
     },
     "chineseTraditional": {
       "UI_STONED47_ACTION_SMOKE": "吸菸",
@@ -117,8 +202,7 @@
       "UI_STONED47_ACTION_GET_STONED": "變得恍惚",
       "UI_STONED47_ACTION_PASS_TIME": "打發時間",
       "UI_STONED47_JOINT_NAME": "大麻煙卷",
-      "UI_STONED47_JOINT_MK_II_NAME": "大麻煙卷 Mk II",
-      "UI_STONED47_ACTION_ROLL": "捲製"
+      "UI_STONED47_JOINT_MK_II_NAME": "大麻煙卷 Mk II"
     },
     "japanese": {
       "UI_STONED47_ACTION_SMOKE": "吸う",
@@ -129,8 +213,7 @@
       "UI_STONED47_ACTION_GET_STONED": "ハイになる",
       "UI_STONED47_ACTION_PASS_TIME": "時間をつぶす",
       "UI_STONED47_JOINT_NAME": "マリファナタバコ",
-      "UI_STONED47_JOINT_MK_II_NAME": "マリファナタバコ Mk II",
-      "UI_STONED47_ACTION_ROLL": "巻く"
+      "UI_STONED47_JOINT_MK_II_NAME": "マリファナタバコ Mk II"
     }
   },
   "localisedLines": {
@@ -138,8 +221,7 @@
     "00F7F9E70A8874F1": "UI_STONED47_ACTION_OFFER",
     "0072AF254B23A8B6": "UI_STONED47_ACTION_SHARE",
     "00745058446EC2D6": "UI_STONED47_ACTION_GET_STONED",
-    "006088DA723F86E2": "UI_STONED47_ACTION_PASS_TIME",
-    "00132CB60E10F30A": "UI_STONED47_ACTION_ROLL"
+    "006088DA723F86E2": "UI_STONED47_ACTION_PASS_TIME"
   },
   "dependencies": [
     {
@@ -898,54 +980,6 @@
     {
       "runtimeID": "00D4B61B36083A6D",
       "toChunk": 0
-    },
-    {
-      "runtimeID": "0054F5121F5446A7",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "0054B9446C790B89",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "0060307DF9AF76E3",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "006DE129D9D1BE4F",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "00ABE9F55F04FC26",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "00CE020F4DDEF9F8",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "00510FE4DE8C5E95",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "00243319C346B6A8",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "004D51FBE90B71A4",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "00A38AE477B82A0D",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "00E66601B026B62D",
-      "toChunk": 29
-    },
-    {
-      "runtimeID": "0078C49DC0E9D312",
-      "toChunk": 29
     }
   ],
   "updateCheck": "https://github.com/charc0al/HM3_Smoking47/releases/latest/download/updates.json"
