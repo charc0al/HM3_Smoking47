@@ -11,6 +11,110 @@
   "contentFolders": [
     "content"
   ],
+  "options": [
+    {
+      "name": "Safehouse Smoking Items",
+      "tooltip": "Adds cigar box by the fireplace, cigarette pack in the garage by the fuse box, and something very nice on the roof :)",
+      "group": "Safehouse",
+      "type": "checkbox",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "safehouse"
+      ],
+      "localisation": {
+        "english": {
+          "UI_STONED47_ACTION_ROLL": "Roll"
+        },
+        "french": {
+          "UI_STONED47_ACTION_ROLL": "Rouler"
+        },
+        "italian": {
+          "UI_STONED47_ACTION_ROLL": "Rolla"
+        },
+        "german": {
+          "UI_STONED47_ACTION_ROLL": "Drehen"
+        },
+        "spanish": {
+          "UI_STONED47_ACTION_ROLL": "Liar"
+        },
+        "russian": {
+          "UI_STONED47_ACTION_ROLL": "Скрутить"
+        },
+        "chineseSimplified": {
+          "UI_STONED47_ACTION_ROLL": "卷制"
+        },
+        "chineseTraditional": {
+          "UI_STONED47_ACTION_ROLL": "捲製"
+        },
+        "japanese": {
+          "UI_STONED47_ACTION_ROLL": "巻く"
+        }
+      },
+      "localisedLines": {
+        "00132CB60E10F30A": "UI_STONED47_ACTION_ROLL"
+      },
+      "dependencies": [
+        {
+          "runtimeID": "0054F5121F5446A7",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "0054B9446C790B89",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "0060307DF9AF76E3",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "006DE129D9D1BE4F",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00ABE9F55F04FC26",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00CE020F4DDEF9F8",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00510FE4DE8C5E95",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00243319C346B6A8",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "004D51FBE90B71A4",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00A38AE477B82A0D",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "00E66601B026B62D",
+          "toChunk": 29
+        },
+        {
+          "runtimeID": "0078C49DC0E9D312",
+          "toChunk": 29
+        }
+      ]
+    },
+    {
+      "name": "Freelancer crash fix",
+      "tooltip": "Removes two safehouse carpets to prevent intermittent loading crashes in SMFv2. DO NOT use this checkbox if you have the same checkbox enabled in my Alcohol mod. Only one is needed.",
+      "group": "Safehouse",
+      "type": "checkbox",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "freelancer_crash_fix"
+      ]
+    }
+  ],
   "localisation": {
     "english": {
       "UI_STONED47_ACTION_SMOKE": "Smoke",

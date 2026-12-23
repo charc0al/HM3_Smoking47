@@ -1,0 +1,3488 @@
+{
+	"tempHash": "00A9B93A825F5BDC",
+	"tbluHash": "005BA5CA6AC00627",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"ccd9a0cf4d181a96",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.0,
+								"y": 0.0,
+								"z": 90.6472270474042
+							},
+							"position": {
+								"x": 1.8145689964294431,
+								"y": -0.16729700565338135,
+								"z": 0.5086749792098999
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"554c30ef3d2f49b3",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_mTransform",
+						"value": {
+							"rotation": {
+								"x": -0.0,
+								"y": 0.0,
+								"z": 90.6472270474042
+							},
+							"position": {
+								"x": 1.8145689964294431,
+								"y": -0.16729700565338135,
+								"z": 0.4723359942436218
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6158ac0cca48",
+				{
+					"parent": "96e562b0ef1874d1",
+					"name": "Charc0al_Smoking_RollingTable",
+					"factory": "[assembly:/_pro/environment/templates/props/furniture/hotel_suite_furniture_a.template?/table_dinner_hotel_classic_a_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/furniture/hotel_suite_furniture_a.template?/table_dinner_hotel_classic_a_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 89.9999965849052
+								},
+								"position": {
+									"x": 22.149999618530273,
+									"y": -178.0,
+									"z": 0.25
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "f73c6d9dc94c2289",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0792b79e7921",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "StyrofoamContainer",
+					"factory": "[assembly:/_pro/environment/geometry/props/containers/container_vegetables_c.wl2?/container_styrofoam_d_00.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 177.3004839661581
+								},
+								"position": {
+									"x": 0.1504359990358353,
+									"y": -0.10063199698925018,
+									"z": 1.0446640253067017
+								},
+								"scale": {
+									"x": 0.9999994191056636,
+									"y": 0.9999994191056636,
+									"z": 1
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1,
+								"y": 0.8999999761581421,
+								"z": 0.5
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9af5dc799e40",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "HotelCandle_Lit",
+					"factory": "[assembly:/_pro/environment/templates/props/decorative/hotel_candleholder_a.template?/hotel_candle_b_00_lit.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/decorative/hotel_candleholder_a.template?/hotel_candle_b_00_lit.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 149.364134009385
+								},
+								"position": {
+									"x": 0.28429800271987915,
+									"y": -0.5619199872016907,
+									"z": 1.41
+								},
+								"scale": {
+									"x": 0.9999995807652516,
+									"y": 0.9999995807652516,
+									"z": 1
+								}
+							}
+						},
+						"PowerBase": { "type": "float32", "value": 0 },
+						"m_vFarAttenuation": {
+							"type": "SVector2",
+							"value": { "x": 0, "y": 0 }
+						},
+						"MultiplyFlameIntensity": {
+							"type": "float32",
+							"value": 350
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe1a9665ee8866",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisPot_E_Left",
+					"factory": "0054F5121F5446A7",
+					"blueprint": "00E6CFDFEDEDEE4E",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -90 },
+								"position": {
+									"x": -0.7732999920845032,
+									"y": -0.25589001178741455,
+									"z": 1.0000699758529663
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedf3cd031d639",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisLeaves_Right",
+					"factory": "0054B9446C790B89",
+					"blueprint": "0022FE3BAB13A58D",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -90 },
+								"position": {
+									"x": 0.9766998291015624,
+									"y": -0.15018460154533386,
+									"z": 1.0000699758529663
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe31d939fd277b",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisPot_A",
+					"factory": "0060307DF9AF76E3",
+					"blueprint": "005F13B09A2634BF",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -90 },
+								"position": {
+									"x": -1.206760048866272,
+									"y": -0.4005280137062073,
+									"z": 1.0000699758529663
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef3b5cb8f8937",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "DeskShelf",
+					"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/desk_office_antique_shelf_a.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_b.template?/desk_office_antique_shelf_a.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -180.0
+								},
+								"position": {
+									"x": -0.24732600152492523,
+									"y": -0.7524870038032532,
+									"z": 1.0010000467300415
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe125806f2c116",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "IncenseStand",
+					"factory": "[assembly:/_pro/environment/templates/props/decorative/hippie_props_a.template?/incense_stand_a_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/decorative/hippie_props_a.template?/incense_stand_a_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -180 },
+								"position": {
+									"x": 0.008724000304937363,
+									"y": -0.6168370246887207,
+									"z": 1.41
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec72d11bfa7ad",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisPot_E_Shelf",
+					"factory": "0054F5121F5446A7",
+					"blueprint": "00E6CFDFEDEDEE4E",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -90 },
+								"position": {
+									"x": 0.6969220042228699,
+									"y": -0.6164399981498718,
+									"z": 1.42
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb92e2aed2b39",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisPot_D_Left",
+					"factory": "006DE129D9D1BE4F",
+					"blueprint": "00DB6C2B2696E993",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -90 },
+								"position": {
+									"x": -0.3812220096588135,
+									"y": -0.21649199724197388,
+									"z": 1.0000699758529663
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe46ca3e1021fb",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "HotelCandle_1",
+					"factory": "[assembly:/_pro/environment/templates/props/decorative/hotel_candleholder_a.template?/hotel_candle_a_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/decorative/hotel_candleholder_a.template?/hotel_candle_a_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -157.10303267072962
+								},
+								"position": {
+									"x": 0.37458398938179016,
+									"y": -0.6690059900283813,
+									"z": 1.41
+								}
+							}
+						},
+						"PowerBase": { "type": "float32", "value": 150 },
+						"m_vFarAttenuation": {
+							"type": "SVector2",
+							"value": { "x": 1, "y": 2 }
+						},
+						"MultiplyFlameIntensity": {
+							"type": "float32",
+							"value": 300
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0b3405cafd14",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CookieBag",
+					"factory": "00ABE9F55F04FC26",
+					"blueprint": "0088AC4D231A7618",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 89.999996584905,
+									"y": 0.0,
+									"z": -103.98783177768117
+								},
+								"position": {
+									"x": 0.41367000341415405,
+									"y": -0.5869899988174438,
+									"z": 1.19
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeeed982cb2c38",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "TableLamp_Right",
+					"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_hokkaido_a.template?/lamp_office_table_a_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_hokkaido_a.template?/lamp_office_table_a_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 1.2293089628219604,
+									"y": 0.07453899830579758,
+									"z": 1.0000699758529663
+								}
+							}
+						},
+						"DiffuseColor": {
+							"type": "SColorRGB",
+							"value": "#bab2ff"
+						},
+						"DiffusePower": {
+							"type": "float32",
+							"value": 200
+						},
+						"GlowPower": { "type": "float32", "value": 100 },
+						"m_vAngularAttenuation": {
+							"type": "SVector2",
+							"value": { "x": 0.5, "y": 1.149999976158142 }
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					},
+					"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef583dc2d233d",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "TableLamp_Left",
+					"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_hokkaido_a.template?/lamp_office_table_a_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_hokkaido_a.template?/lamp_office_table_a_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": -176.3237286905698
+								},
+								"position": {
+									"x": -0.894199013710022,
+									"y": 0.07131999731063843,
+									"z": 1.0000699758529663
+								},
+								"scale": {
+									"x": 0.9999994237716394,
+									"y": 0.9999994237716394,
+									"z": 1
+								}
+							}
+						},
+						"DiffuseColor": {
+							"type": "SColorRGB",
+							"value": "#bab2ff"
+						},
+						"DiffusePower": {
+							"type": "float32",
+							"value": 200
+						},
+						"GlowPower": { "type": "float32", "value": 100 },
+						"m_vAngularAttenuation": {
+							"type": "SVector2",
+							"value": { "x": 0.5, "y": 1.149999976158142 }
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					},
+					"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe53ca7d178fe9",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisLeaves_Center",
+					"factory": "0054B9446C790B89",
+					"blueprint": "0022FE3BAB13A58D",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": -149.99993732338783
+								},
+								"position": {
+									"x": 0.2184749990701675,
+									"y": -0.07778900116682053,
+									"z": 1.0000699758529663
+								},
+								"scale": {
+									"x": 1.000000263689916,
+									"y": 1.000000263689916,
+									"z": 1
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8dcdf967fbab",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "Ashtray",
+					"factory": "[assembly:/_pro/environment/templates/props/accessories/cigarette_a.template?/ashtray_b_empty_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/accessories/cigarette_a.template?/ashtray_b_empty_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 59.12499216510279
+								},
+								"position": {
+									"x": -0.3300290107727051,
+									"y": 0.34831199049949646,
+									"z": 1.0000699758529663
+								},
+								"scale": {
+									"x": 1.000000407480414,
+									"y": 1.000000407480414,
+									"z": 1
+								}
+							}
+						},
+						"m_eRoomBehaviour": {
+							"type": "ZSpatialEntity.ERoomBehaviour",
+							"value": "ROOM_DYNAMIC"
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48"
+						}
+					},
+					"subsets": { "AudioEmitters": ["fffffffffffffffe"] }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec4c623e400c3",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisLeaves_Left",
+					"factory": "0054B9446C790B89",
+					"blueprint": "0022FE3BAB13A58D",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 85.19159828993784
+								},
+								"position": {
+									"x": -0.5944210290908813,
+									"y": 0.19596900045871735,
+									"z": 1.0000699758529663
+								},
+								"scale": {
+									"x": 1.0000008492915238,
+									"y": 1.0000008492915238,
+									"z": 1
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedb06332b9c43",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisPot_D_Shelf",
+					"factory": "006DE129D9D1BE4F",
+					"blueprint": "00DB6C2B2696E993",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": 94.15420094436192
+								},
+								"position": {
+									"x": -0.5348629951477051,
+									"y": -0.5681920051574707,
+									"z": 1.49
+								},
+								"scale": {
+									"x": 1.000000568993212,
+									"y": 1.000000568993212,
+									"z": 1
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb81b1d338163",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "HotelCandle_2",
+					"factory": "[assembly:/_pro/environment/templates/props/decorative/hotel_candleholder_a.template?/hotel_candle_a_00.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/decorative/hotel_candleholder_a.template?/hotel_candle_a_00.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -157.10318872007858
+								},
+								"position": {
+									"x": 0.21529799699783325,
+									"y": -0.6804659962654114,
+									"z": 1.409999966621399
+								}
+							}
+						},
+						"PowerBase": { "type": "float32", "value": 150 },
+						"m_vFarAttenuation": {
+							"type": "SVector2",
+							"value": {
+								"x": 0.7799999713897705,
+								"y": 1.3899999856948853
+							}
+						},
+						"MultiplyFlameIntensity": {
+							"type": "float32",
+							"value": 300
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe61b01c8b9f11",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "CannabisPot_D_Right",
+					"factory": "006DE129D9D1BE4F",
+					"blueprint": "00DB6C2B2696E993",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -90 },
+								"position": {
+									"x": 1.227782964706421,
+									"y": -0.5121150016784668,
+									"z": 1.0000699758529663
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe89a5369ec4d1",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "JointRollingTray",
+					"factory": "00CE020F4DDEF9F8",
+					"blueprint": "007DD91B15005CA0",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 0,
+									"y": 0,
+									"z": -177.23658430768972
+								},
+								"position": {
+									"x": 0.044684998691082,
+									"y": 0.47805801033973694,
+									"z": 1.0000710487365725
+								},
+								"scale": {
+									"x": 0.9999997377953234,
+									"y": 0.9999997377953234,
+									"z": 1
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe61b0b02cda31",
+				{
+					"parent": "cafe0792b79e7921",
+					"name": "CannabisBuds",
+					"factory": "00510FE4DE8C5E95",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -180 },
+								"position": {
+									"x": -0.0036009999457746744,
+									"y": -0.01642500050365925,
+									"z": 0.040247999131679535
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0106899738311768,
+								"y": 0.9293299913406372,
+								"z": 1
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe0792b79e7921"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9aaca0d05e0c",
+				{
+					"parent": "cafe0792b79e7921",
+					"name": "StyrofoamLid",
+					"factory": "[assembly:/_pro/environment/geometry/props/containers/container_vegetables_c.wl2?/container_styrofoam_d_lid_00.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -180,
+									"y": 0,
+									"z": 0.5878652135877127
+								},
+								"position": {
+									"x": -0.00003099999958067201,
+									"y": -0.00005999999848427251,
+									"z": -0.02331399917602539
+								},
+								"scale": {
+									"x": 0.9999992933471904,
+									"y": 0.9999992933471904,
+									"z": 1
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1,
+								"y": 0.8999999761581421,
+								"z": 1
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe0792b79e7921"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeaa7a9f9321b2",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "RollJoint",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed4895cb645a8",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "JointInHand",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe573f3d81f82b",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "GiveRolledJoint",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6d0b98418457",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "SmokingEffects",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe315de497b8d4",
+				{
+					"parent": "cafe6d0b98418457",
+					"name": "EVT_IsSmoking",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_bool.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafeb4ecd089a5b0",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb4ecd089a5b0",
+				{
+					"parent": "cafe315de497b8d4",
+					"name": "Token_IsSmoking",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_PlayerIsSmoking"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe68da5b3f93e6",
+				{
+					"parent": "cafe6d0b98418457",
+					"name": "EVT_AddStonednessLevel",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe3fc6b2b48a61",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3fc6b2b48a61",
+				{
+					"parent": "cafe68da5b3f93e6",
+					"name": "Token_AddStonednessLevel",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_StonednessAddOne"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6aaf2deae0b7",
+				{
+					"parent": "cafe6d0b98418457",
+					"name": "EVT_RegularSmokeFinished",
+					"factory": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/events/eventchannel.template?/eventchanneltransmitter_void.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_rChannelToken": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe281dafcc2afd",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe281dafcc2afd",
+				{
+					"parent": "cafe6aaf2deae0b7",
+					"name": "Token_RegularSmokeFinished",
+					"factory": "[modules:/ztokenidentity.class].pc_entitytype",
+					"blueprint": "[modules:/ztokenidentity.class].pc_entityblueprint",
+					"properties": {
+						"m_sName": {
+							"type": "ZString",
+							"value": "Smoking47_RegularSmokingCompleted"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef37159df5c16",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "Spatial_RollPrompt",
+					"factory": "[modules:/zspatialentity.class].pc_entitytype",
+					"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0.14,
+									"y": 0.075,
+									"z": 0.28
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee6f3309e0e35",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "Spatial_RollPosition",
+					"factory": "[modules:/zspatialentity.class].pc_entitytype",
+					"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": -0.097252,
+									"y": 1.182007,
+									"z": 0.015
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec1bd28f8796b",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "BoxVolume_RollActivation",
+					"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+					"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+					"properties": {
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_vGlobalSize": {
+							"type": "SVector3",
+							"value": { "x": 3, "y": 2.6, "z": 3 }
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						},
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": { "x": 0.1, "y": -0.7, "z": 0 }
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe7e81eb61d466",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "HM5Action_Roll",
+					"factory": "[modules:/zhm5action.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5action.class].pc_entityblueprint",
+					"properties": {
+						"m_aSubactions": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe31cdce9794c9"],
+							"postInit": true
+						},
+						"m_bRequiresHitmanFacing": {
+							"type": "bool",
+							"value": false
+						},
+						"m_aPromptPositions": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafef37159df5c16"],
+							"postInit": true
+						},
+						"m_aUIHighlightGeom": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe89a5369ec4d1"],
+							"postInit": true
+						},
+						"m_aIgnoreCollisionGeom": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": []
+						},
+						"m_bWorldAlignPrompt": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bWorldAlignRotateHorizontalOnly": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bIgnoreCollision": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bRequiresHitmanInFront": {
+							"type": "bool",
+							"value": false
+						},
+						"m_Object": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						},
+						"m_sDefaultItemName": {
+							"type": "ZString",
+							"value": "Roll"
+						},
+						"m_sActionName": {
+							"type": "ZString",
+							"value": "use"
+						},
+						"m_rActivateBoxVolume": {
+							"type": "SEntityTemplateReference",
+							"value": "cafec1bd28f8796b",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe31cdce9794c9",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "Subaction_Roll",
+					"factory": "[modules:/zsubaction.class].pc_entitytype",
+					"blueprint": "[modules:/zsubaction.class].pc_entityblueprint",
+					"properties": {
+						"m_eActionType": {
+							"type": "EActionType",
+							"value": "AT_USE_NORMAL"
+						},
+						"m_eInputAction": {
+							"type": "EHM5GameInputFlag",
+							"value": "eGameInputActionDoor"
+						},
+						"m_sPromptText": {
+							"type": "ZString",
+							"value": "Roll"
+						},
+						"m_sPromptTextPassive": {
+							"type": "ZString",
+							"value": ""
+						},
+						"m_rPromptTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_roll.sweetline].pc_sweetline",
+								"flag": "5F"
+							}
+						},
+						"m_bCanBeOperatedWithItemsInHand": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCanBeOperatedFromAnyAngle": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bOverrideInteractionRange": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fOverrideInteractionRangeValue": {
+							"type": "float32",
+							"value": 2
+						},
+						"m_bShowUnusableAsGrayedInteraction": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bPlaySwipeIfThereIsNoAnim": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bRestorePreSubactionItems": {
+							"type": "bool",
+							"value": false
+						},
+						"m_rContextLocation": {
+							"type": "SEntityTemplateReference",
+							"value": "cafee6f3309e0e35",
+							"postInit": true
+						},
+						"m_rContextObjectSpatial": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						},
+						"m_bIgnoreCollision": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCanBeOperatedWithItemInLeftHand": {
+							"type": "bool",
+							"value": true
+						}
+					},
+					"events": {
+						"PromptExecuted": {
+							"EnterSafeZone": ["cafe34e188d0ed97"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe31cbd8661c0b",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "ValueInt_NetworkIndex",
+					"factory": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valueint.template?/valueint.entitytemplate].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef16357f9c627",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "ChildNetworkSelector_RollAndSmoke",
+					"factory": "[modules:/zchildnetworkselectorentity.class].pc_entitytype",
+					"blueprint": "[modules:/zchildnetworkselectorentity.class].pc_entityblueprint",
+					"properties": {
+						"m_aChildNetworks": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe872e5b1b88c3"],
+							"postInit": true
+						},
+						"m_rSelectedIndex": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe31cbd8661c0b",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe872e5b1b88c3",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "ChildNetwork_RollAndSmoke",
+					"factory": "[modules:/zchildnetworkentity.class].pc_entitytype",
+					"blueprint": "[modules:/zchildnetworkentity.class].pc_entityblueprint",
+					"properties": {
+						"m_RuntimeNetworkResourceID": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "00243319C346B6A8",
+								"flag": "9F"
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb22ba5544759",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "Lighter",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe629bf0eda846",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "2_AccessoryItem_FlipLighter",
+					"factory": "[assembly:/_pro/items/templates/accessories/lighters.template?/accessoryitem_flip_lighter_a.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/items/templates/accessories/lighters.template?/accessoryitem_flip_lighter_a.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": { "x": 0, "y": 0, "z": 0 },
+								"rotation": { "x": 0, "y": 0, "z": 0 }
+							}
+						},
+						"m_bVisibleOnStartup": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bKinematicOnStartup": {
+							"type": "bool",
+							"value": true
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": null,
+							"postInit": true
+						},
+						"m_bStrikeSoundEnabled": {
+							"type": "bool",
+							"value": false
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec0dbfde015a0",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "HeroAccessoryItemAction_LeftHand",
+					"factory": "[modules:/zheroaccessoryitemaction.class].pc_entitytype",
+					"blueprint": "[modules:/zheroaccessoryitemaction.class].pc_entityblueprint",
+					"properties": {
+						"m_rAccessoryItem": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe629bf0eda846"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed9721e4906d0",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "TimerSimple_ShowLighterDelay",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 15767
+						}
+					},
+					"events": { "Out": { "In": ["cafe50bf9cdd36b5"] } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe02f1eb3967b9",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "TimerSimple_FlameDuration",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 2000
+						}
+					},
+					"events": {
+						"Out": {
+							"In": ["cafef636d078093f"],
+							"TurnOff": ["cafe629bf0eda846"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe50bf9cdd36b5",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "1_SignalFork_Void_ShowLighter",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": {
+							"AttachLeftHand": ["cafec0dbfde015a0"]
+						},
+						"Out02": { "SetPosition": ["cafe584f7cb201da"] },
+						"Out03": {
+							"SetAngles": ["cafed5f70982db01"],
+							"Attach": ["cafe629bf0eda846"]
+						},
+						"Out04": { "In": ["cafeba8d24baa8df"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe37bdcd2bcb6f",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "SignalFork_Void_DetachAndHide",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out02": { "Detach": ["cafec0dbfde015a0"] },
+						"Out03": { "SetInvisible": ["cafe629bf0eda846"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe584f7cb201da",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "0_SetPosition_ApplyLighterOffset",
+					"factory": "[modules:/zsetpositionentity.class].pc_entitytype",
+					"blueprint": "[modules:/zsetpositionentity.class].pc_entityblueprint",
+					"properties": {
+						"m_bSetLocalPosition": {
+							"type": "bool",
+							"value": true
+						},
+						"m_Entity": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe629bf0eda846",
+							"postInit": true
+						},
+						"m_Reference": {
+							"type": "SEntityTemplateReference",
+							"value": "cafea532b408a58e",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed5f70982db01",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "1_SetRotation_ApplyLighterRotation",
+					"factory": "[modules:/zsetrotationentity.class].pc_entitytype",
+					"blueprint": "[modules:/zsetrotationentity.class].pc_entityblueprint",
+					"properties": {
+						"m_bSetLocalRotation": {
+							"type": "bool",
+							"value": true
+						},
+						"m_Geom": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe629bf0eda846",
+							"postInit": true
+						},
+						"m_fAngles": {
+							"type": "SVector3",
+							"value": {
+								"x": 131,
+								"y": -34.79999923706055,
+								"z": 29.200000762939453
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafea532b408a58e",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "0_Spatial_LighterPosition",
+					"factory": "[modules:/zspatialentity.class].pc_entitytype",
+					"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 0.08,
+									"y": 0.021,
+									"z": -0.01
+								},
+								"rotation": { "x": 0, "y": 0, "z": 0 }
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeba8d24baa8df",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "TimerSimple_IgnitionDelay",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 200
+						}
+					},
+					"events": {
+						"Out": {
+							"TurnOn": ["cafe629bf0eda846"],
+							"In": ["cafe02f1eb3967b9"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef636d078093f",
+				{
+					"parent": "cafeb22ba5544759",
+					"name": "TimerSimple_HideLighterDelay",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 1000
+						}
+					},
+					"events": { "Out": { "In": ["cafe37bdcd2bcb6f"] } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2b8e835f1cbe",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "MouthSmoke",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+					"properties": {}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4c49f2416aac",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "Spatial_MouthSmokeAnchor",
+					"factory": "[modules:/zspatialentity.class].pc_entitytype",
+					"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3a5c3cc12eea",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "HeroBoneAttach_MouthSmokeToHead",
+					"factory": "[modules:/zheroboneattachentity.class].pc_entitytype",
+					"blueprint": "[modules:/zheroboneattachentity.class].pc_entityblueprint",
+					"properties": {
+						"m_BoneName": {
+							"type": "ZString",
+							"value": "head"
+						},
+						"m_spatial": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe4c49f2416aac",
+							"postInit": true
+						},
+						"m_bStartAttached": {
+							"type": "bool",
+							"value": false
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee77c5daa9e7a",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "FxPbSmoke_MouthSmoke",
+					"factory": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/smoke/fx_smoke.template?/fx_pb_smoke.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_vGravity": {
+							"type": "SVector3",
+							"value": {
+								"x": 0,
+								"y": 0,
+								"z": 0.119999997317791
+							}
+						},
+						"m_fFriction": { "type": "float32", "value": 200 },
+						"m_fParticleSizeMin": {
+							"type": "float32",
+							"value": 0.7400000095367432
+						},
+						"m_fParticleSizeMax": {
+							"type": "float32",
+							"value": 1.2899999618530271
+						},
+						"m_ParticleColorRangeStart": {
+							"type": "SColorRGB",
+							"value": "#d4d4d4"
+						},
+						"m_ParticleColorRangeEnd": {
+							"type": "SColorRGB",
+							"value": "#d4d4d4"
+						},
+						"m_fArrayIndexB": {
+							"type": "float32",
+							"value": 63
+						},
+						"SizeAddMin": { "type": "float32", "value": 8 },
+						"SizeAddMax": { "type": "float32", "value": 20 },
+						"AlphaCurve": {
+							"type": "ZCurve",
+							"value": {
+								"data": [
+									[
+										0, 0.003636363660916686, 0, 0,
+										-0.21381862461566925,
+										0.7119938135147095,
+										4.7914668592705637e-17,
+										0.003636363660916686
+									],
+									[
+										0.02083333395421505,
+										0.5018115639686584, 0, 0,
+										-0.21381862461566925,
+										-0.07053794711828232,
+										0.7825317978858948,
+										0.5018115639686584
+									],
+									[
+										0.0416666679084301,
+										0.99998676776886, 0, 0,
+										-0.007352066226303577,
+										0.01102809887379408,
+										3.535621711150586e-19,
+										0.99998676776886
+									],
+									[
+										0.0964912250638008,
+										1.0036628246307373, 0, 0,
+										0.21538788080215457,
+										-0.7172192931175232,
+										-4.826632292343664e-17,
+										1.0036628246307373
+									],
+									[
+										0.5482456088066101,
+										0.5018314123153687, 0, 0,
+										0.21538788080215457,
+										0.07105564326047897,
+										-0.7882749438285828,
+										0.5018314123153687
+									],
+									[
+										1, -8.673617379884035e-18, 0, 0, 0,
+										0, 0, -8.673617379884035e-18
+									]
+								]
+							}
+						},
+						"m_FixedAlpha": {
+							"type": "float32",
+							"value": 0.4
+						},
+						"m_bRandomRotation": {
+							"type": "bool",
+							"value": true
+						},
+						"AnimCurve": {
+							"type": "ZCurve",
+							"value": {
+								"data": [
+									[
+										0, 0, -0.2913208603858948,
+										-0.0073080165311694145,
+										1.1198828220367432,
+										-2.014216899871826,
+										2.192963123321533, 0
+									],
+									[1, 1, 0, 0, 0, 0, 0, 1]
+								]
+							}
+						},
+						"m_fTimeToLiveSecondsMax": {
+							"type": "float32",
+							"value": 9
+						},
+						"m_fMotionStretchFactor": {
+							"type": "float32",
+							"value": 25
+						},
+						"m_fRotationSpeedMin": {
+							"type": "float32",
+							"value": -0.05000000074505806
+						},
+						"m_fRotationSpeedMax": {
+							"type": "float32",
+							"value": 0.05000000074505806
+						},
+						"m_fTimeToLiveSecondsMin": {
+							"type": "float32",
+							"value": 0.30000001192092896
+						},
+						"m_fWindMultiplier": {
+							"type": "float32",
+							"value": 0.07999999821186066
+						},
+						"m_nMultiTrackLength": {
+							"type": "int32",
+							"value": 8
+						},
+						"m_fMinDistance": {
+							"type": "float32",
+							"value": 1
+						},
+						"m_fDistanceToOthersFactor": {
+							"type": "float32",
+							"value": 0.009999999776482582
+						},
+						"m_bRandomFlipU": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bRandomFlipV": { "type": "bool", "value": true }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8af9ecc69d31",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "FxPrSmokeWispyGeneric4T8x4_MouthSmoke",
+					"factory": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/effects/templates/particlerenderers/fx_pr_smoke.template?/fx_pr_smoke_wispy_generic_4t_8x4.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Translucency": { "type": "float32", "value": 3 },
+						"Detail": { "type": "float32", "value": 1 },
+						"Diffusion": { "type": "float32", "value": 0 },
+						"SphericalNormals": {
+							"type": "float32",
+							"value": 0
+						},
+						"BumpScale": { "type": "float32", "value": 1 },
+						"AlphaIntersection": {
+							"type": "float32",
+							"value": 10
+						},
+						"Reflectance": {
+							"type": "float32",
+							"value": 0.4000000059604645
+						},
+						"Glossiness": { "type": "float32", "value": 0 },
+						"FlowTurbulenceStart": {
+							"type": "float32",
+							"value": 12
+						},
+						"FlowTurbulenceEnd": {
+							"type": "float32",
+							"value": 12
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe658b7aac5e29",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "ParticleEmitterPoint_MouthSmoke",
+					"factory": "[modules:/zparticleemitterpointentity.class].pc_entitytype",
+					"blueprint": "[modules:/zparticleemitterpointentity.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -90.47083054787647,
+									"y": -89.75707333316042,
+									"z": 179.85416371150308
+								},
+								"position": {
+									"x": -0.00800000037997961,
+									"y": 0.11400000005960464,
+									"z": 0
+								},
+								"scale": {
+									"x": 0.999999974743298,
+									"y": 0.9999999878324612,
+									"z": 0.9999999879346256
+								}
+							}
+						},
+						"m_ParticleController": {
+							"type": "SEntityTemplateReference",
+							"value": "cafee77c5daa9e7a"
+						},
+						"m_ParticleRender": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe8af9ecc69d31"
+						},
+						"m_fSpeedMax": {
+							"type": "float32",
+							"value": 0.5600000023841858
+						},
+						"m_fSpeedMin": {
+							"type": "float32",
+							"value": 0.3499999940395355
+						},
+						"m_bEnabled": { "type": "bool", "value": false },
+						"m_eRoomBehaviour": {
+							"type": "ZSpatialEntity.ERoomBehaviour",
+							"value": "ROOM_STATIC"
+						},
+						"m_fParticlesPerSecond": {
+							"type": "float32",
+							"value": 100
+						},
+						"m_fFixedEmissionCount": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_fParticlesPerSecondMax": {
+							"type": "float32",
+							"value": 150
+						},
+						"m_fEmissionCameraProximity": {
+							"type": "float32",
+							"value": 25
+						},
+						"m_fOuterConeAngle": {
+							"type": "float32",
+							"value": 25
+						},
+						"m_bUseTrackSequence": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fFudge": { "type": "float32", "value": 1 },
+						"m_ParticleShaderParameters": {
+							"type": "SEntityTemplateReference",
+							"value": {
+								"ref": "cafe8af9ecc69d31",
+								"externalScene": null,
+								"exposedEntity": "FX_PSP_Smoke_Generic"
+							}
+						},
+						"m_fEmissionTimeSeconds": {
+							"type": "float32",
+							"value": 2.5
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe4c49f2416aac",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9a8d0eb838fb",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "TimerSimple_MouthAttachmentDelay",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": { "type": "int32", "value": 1 }
+					},
+					"events": {
+						"Out": { "Activate": ["cafe658b7aac5e29"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe75e7472b3586",
+				{
+					"parent": "cafed4895cb645a8",
+					"name": "Spatial_RightHandAnchor",
+					"factory": "[modules:/zspatialentity.class].pc_entitytype",
+					"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4c2f1f1dd870",
+				{
+					"parent": "cafed4895cb645a8",
+					"name": "HeroBoneAttach_RightHandAttacher",
+					"factory": "[modules:/zheroboneattachentity.class].pc_entitytype",
+					"blueprint": "[modules:/zheroboneattachentity.class].pc_entityblueprint",
+					"properties": {
+						"m_BoneName": {
+							"type": "ZString",
+							"value": "R_Hand_Attacher"
+						},
+						"m_spatial": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe75e7472b3586",
+							"postInit": true
+						},
+						"m_bStartAttached": {
+							"type": "bool",
+							"value": false
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9b785a342841",
+				{
+					"parent": "cafed4895cb645a8",
+					"name": "AccessoryItem_RolledJoint",
+					"factory": "[assembly:/_pro/items/templates/accessories/joint_a.template?/accessoryitem_joint_a.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/items/templates/accessories/joint_a.template?/accessoryitem_joint_a.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_bVisibleOnStartup": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bKinematicOnStartup": {
+							"type": "bool",
+							"value": true
+						},
+						"m_ItemScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe75e7472b3586",
+							"postInit": true
+						},
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"position": {
+									"x": 0,
+									"y": 0.015,
+									"z": -0.0015
+								},
+								"rotation": { "x": 0, "y": 0, "z": 0 }
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafea8c1abe5cd53",
+				{
+					"parent": "cafed4895cb645a8",
+					"name": "TimerSimple_ShowRolledJoint",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 10133
+						}
+					},
+					"events": {
+						"Out": {
+							"Attach": ["cafe4c2f1f1dd870"],
+							"In": ["cafe6bbf9fb3b235"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe6bbf9fb3b235",
+				{
+					"parent": "cafed4895cb645a8",
+					"name": "TimerSimple_ShowAfterAttach",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": { "type": "int32", "value": 1 }
+					},
+					"events": {
+						"Out": { "SetVisible": ["cafe9b785a342841"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0a0f243c9328",
+				{
+					"parent": "cafed4895cb645a8",
+					"name": "TimerSimple_Inhale",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 16567
+						}
+					},
+					"events": {
+						"Out": {
+							"Ignite": ["cafe9b785a342841"],
+							"TransmitEvent": ["cafe68da5b3f93e6"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafed4b98252c4b6",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "TimerSimple_Exhale",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 19633
+						}
+					},
+					"events": {
+						"Out": {
+							"Attach": ["cafe3a5c3cc12eea"],
+							"In": ["cafe9a8d0eb838fb"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3890cb127ca1",
+				{
+					"parent": "cafe2b8e835f1cbe",
+					"name": "TimerSimple_EndExhale",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 22500
+						}
+					},
+					"events": {
+						"Out": {
+							"Deactivate": ["cafe658b7aac5e29"],
+							"Detach": ["cafe3a5c3cc12eea"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe101112b49f84",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "ItemRepositoryKey_Joint",
+					"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+					"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+					"properties": {
+						"m_RepositoryId": {
+							"type": "ZGuid",
+							"value": "ac1f44ac-0542-4e3e-9805-81ceeb499804"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4eee5f10297d",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "HeroItemAction_PickupRolledJoint",
+					"factory": "[modules:/zheroitemaction.class].pc_entitytype",
+					"blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+					"properties": {
+						"m_rHitmanCharacter": {
+							"type": "SEntityTemplateReference",
+							"value": "86ed890fa30fa1c7",
+							"postInit": true
+						}
+					},
+					"events": {
+						"OnItemChanged": { "In": ["cafee8427de6c752"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe11834888658c",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "ItemSpawner_RolledJoint",
+					"factory": "[modules:/zitemspawner.class].pc_entitytype",
+					"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0.045,
+									"y": 0.478,
+									"z": 1.12
+								}
+							}
+						},
+						"m_rMainItemKey": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe101112b49f84"
+						},
+						"m_bSpawnOnStart": {
+							"type": "bool",
+							"value": false
+						},
+						"m_eRoomBehaviour": {
+							"type": "ZSpatialEntity.ERoomBehaviour",
+							"value": "ROOM_DYNAMIC"
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					},
+					"events": {
+						"ItemSpawned": { "SetItem": ["cafe4eee5f10297d"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafee8427de6c752",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "TimerSimple_PickupAfterBinding",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 100
+						}
+					},
+					"events": {
+						"Out": { "PickupIntoHands": ["cafe4eee5f10297d"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe57e01006cf50",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "TimerSimple_RollAndSmokeDuration",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 23900
+						}
+					},
+					"events": {
+						"Out": {
+							"Enable": ["cafe1eec24589795"],
+							"In": ["cafeee13f7f3d87c"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeee13f7f3d87c",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "TimerSimple_ExitSafeZoneDelay",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": { "type": "int32", "value": 1 }
+					},
+					"events": {
+						"Out": {
+							"ExitSafeZoneNoAnim": ["cafe34e188d0ed97"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe1eec24589795",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "SignalGate_Void_RewardCompletedRoll",
+					"factory": "[modules:/zsignalgateentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalgateentity_void.class].pc_entityblueprint",
+					"properties": {
+						"m_bEnabled": { "type": "bool", "value": false }
+					},
+					"events": { "Out": { "In": ["cafefd14d79970aa"] } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafefd14d79970aa",
+				{
+					"parent": "cafe573f3d81f82b",
+					"name": "SignalFork_Void_FinishRoll",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": { "Disable": ["cafe1eec24589795"] },
+						"Out02": { "SpawnItem": ["cafe11834888658c"] },
+						"Out03": { "TransmitEvent": ["cafe68da5b3f93e6"] },
+						"Out04": { "TransmitEvent": ["cafe6aaf2deae0b7"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe34e188d0ed97",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "HM5DisguiseSafeZone_RollAndSmoke",
+					"factory": "[modules:/zhm5disguisesafezoneentity.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5disguisesafezoneentity.class].pc_entityblueprint",
+					"properties": {
+						"m_pSafeZoneNetwork": {
+							"type": "SEntityTemplateReference",
+							"value": "cafef16357f9c627"
+						},
+						"m_aInputListeners": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": [],
+							"postInit": true
+						},
+						"m_bSetPositionOnExit": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fPitchAngle": { "type": "float32", "value": 0 },
+						"m_fYawAngle": { "type": "float32", "value": 0 },
+						"m_bAlignPitchAngle": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bAlignYawAngle": {
+							"type": "bool",
+							"value": false
+						},
+						"m_pSafeZoneOrigin": {
+							"type": "SEntityTemplateReference",
+							"value": "cafee6f3309e0e35",
+							"postInit": true
+						},
+						"m_bBlendOutCloth": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fClothBlendTime": {
+							"type": "float32",
+							"value": 2
+						},
+						"m_pSafeZoneLoopPosition": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						},
+						"m_bHideItems": { "type": "bool", "value": false },
+						"m_bDropAndPickupLeftHandItem": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bHideNonLeftHandItems": {
+							"type": "bool",
+							"value": true
+						}
+					},
+					"events": {
+						"OnEntering": {
+							"Disable": ["cafe1eec24589795"],
+							"TransmitTrue": ["cafe315de497b8d4"],
+							"In": [
+								"cafea8c1abe5cd53",
+								"cafed9721e4906d0",
+								"cafe0a0f243c9328",
+								"cafed4b98252c4b6",
+								"cafe3890cb127ca1",
+								"cafe57e01006cf50"
+							]
+						},
+						"OnLeft": {
+							"Stop": [
+								"cafed9721e4906d0",
+								"cafe02f1eb3967b9",
+								"cafeba8d24baa8df",
+								"cafef636d078093f",
+								"cafe9a8d0eb838fb",
+								"cafea8c1abe5cd53",
+								"cafe6bbf9fb3b235",
+								"cafe0a0f243c9328",
+								"cafed4b98252c4b6",
+								"cafe3890cb127ca1",
+								"cafe57e01006cf50",
+								"cafeee13f7f3d87c"
+							],
+							"SetInvisible": ["cafe9b785a342841"],
+							"TriggerEvent08": ["cafe9b785a342841"],
+							"Detach": [
+								"cafe4c2f1f1dd870",
+								"cafe3a5c3cc12eea"
+							],
+							"Deactivate": ["cafe658b7aac5e29"],
+							"TransmitFalse": ["cafe315de497b8d4"],
+							"In": ["cafe37bdcd2bcb6f", "cafe1eec24589795"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0ed0d3046238",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "RooftopGarden",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe7f9dd4ba79b1",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "LaboratoryCrate_Leafy",
+					"factory": "[assembly:/_pro/environment/templates/props/laboratory/laboratory_props.template?/laboratory_crate_hightech_b_bottom_only.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/laboratory/laboratory_props.template?/laboratory_crate_hightech_b_bottom_only.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 89.9999965849052
+								},
+								"position": {
+									"x": -1.950000047683716,
+									"y": 0.05999755859375,
+									"z": 0.0
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe510e00798727",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "CrateLeaves",
+					"factory": "00E66601B026B62D",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -179.94404708809589
+								},
+								"position": {
+									"x": -0.01092529296875,
+									"y": -0.05041282996535301,
+									"z": 0.4699999988079071
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedc72bd9baef8",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant01",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 27.748828902518767,
+									"y": 40.970088181209455,
+									"z": -39.78903753628639
+								},
+								"position": {
+									"x": -0.14889100193977356,
+									"y": 0.098021999001503,
+									"z": 0.5
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec3b66f5b17c7",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant02",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 15.519414857174034,
+									"y": -31.451575426121096,
+									"z": 66.50837929177095
+								},
+								"position": {
+									"x": 0.5481489896774292,
+									"y": -0.22451800107955933,
+									"z": 0.5
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1"
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2310cf5b2601",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant03",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 51.89003592261419,
+									"y": -0.6249354382276731,
+									"z": 89.03979191413488
+								},
+								"position": {
+									"x": 0.28414198756217957,
+									"y": 0.09075900167226791,
+									"z": 0.5
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec25781502f9a",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant04",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 32.86366947505427,
+									"y": -7.626384176797361,
+									"z": -151.88521830687395
+								},
+								"position": {
+									"x": -0.45348700881004333,
+									"y": -0.17987099289894104,
+									"z": 0.5
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8e7161982482",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_01",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 25 },
+								"position": {
+									"x": -3.42,
+									"y": -0.76,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe64641b146896",
+				{
+					"parent": "cafe8e7161982482",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe8e7161982482",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec571c0c723b0",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_02",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 140 },
+								"position": {
+									"x": -3.49,
+									"y": 0.29,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec44837f19da4",
+				{
+					"parent": "cafec571c0c723b0",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafec571c0c723b0",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafea967028b3bbb",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_03",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 65 },
+								"position": {
+									"x": 2.16,
+									"y": -0.55,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb9dec3e2ccec",
+				{
+					"parent": "cafea967028b3bbb",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafea967028b3bbb",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe405c8925a8bb",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_04",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -65 },
+								"position": {
+									"x": 3.09,
+									"y": -0.74,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3430a220d4ba",
+				{
+					"parent": "cafe405c8925a8bb",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe405c8925a8bb",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2df71f24f3d9",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_05",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -0.055952911904113965
+								},
+								"position": {
+									"x": 2.899993896484375,
+									"y": 0.2700030207633972,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeac5b3ef11985",
+				{
+					"parent": "cafe2df71f24f3d9",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe2df71f24f3d9",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe623351e9a2b5",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_06",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 149.99997622917527
+								},
+								"position": {
+									"x": 3.899993896484375,
+									"y": 0.27000105381011963,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe10296cc20ef4",
+				{
+					"parent": "cafe623351e9a2b5",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe623351e9a2b5",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe76e5a158eebc",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_07",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 169.99999333571898
+								},
+								"position": {
+									"x": 3.899993896484375,
+									"y": -0.7299989461898804,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe38c292cef901",
+				{
+					"parent": "cafe76e5a158eebc",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe76e5a158eebc",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe63aefd37a809",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_08",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -149.99977508236506
+								},
+								"position": {
+									"x": 4.899993896484375,
+									"y": -0.7299990057945251,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafead7ab1eb8680",
+				{
+					"parent": "cafe63aefd37a809",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe63aefd37a809",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb8a15a58e192",
+				{
+					"parent": "bdd2f3ef19f86bbb",
+					"name": "Charc0al_Smoking_SafehouseItems",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe09a560b345bd",
+				{
+					"parent": "cafeb8a15a58e192",
+					"name": "ItemRepositoryKey_CigarettePack",
+					"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+					"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+					"properties": {
+						"m_RepositoryId": {
+							"type": "ZGuid",
+							"value": "434eb73c-bdd4-47ed-b1d6-57acc4efc3f7"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedc97705859c6",
+				{
+					"parent": "cafeb8a15a58e192",
+					"name": "ItemRepositoryKey_CigarBox",
+					"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+					"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+					"properties": {
+						"m_RepositoryId": {
+							"type": "ZGuid",
+							"value": "0f901c2c-3bcc-42f8-abc0-1f9b81fcd72f"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb299a8a4f326",
+				{
+					"parent": "cafeb8a15a58e192",
+					"name": "ItemSpawner_CigarettePack_RollingTable",
+					"factory": "[modules:/zitemspawner.class].pc_entitytype",
+					"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -16.000001884257724
+								},
+								"position": {
+									"x": 1.3,
+									"y": 0.57500159740448,
+									"z": 1.0
+								}
+							}
+						},
+						"m_rMainItemKey": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe09a560b345bd",
+							"postInit": true
+						},
+						"m_bSpawnOnStart": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe7a9d420c383e",
+				{
+					"parent": "cafeb8a15a58e192",
+					"name": "ItemSpawner_CigarBox_Fireplace",
+					"factory": "[modules:/zitemspawner.class].pc_entitytype",
+					"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -90.0,
+									"y": 0.0,
+									"z": -90.0
+								},
+								"position": {
+									"x": 21.700000762939453,
+									"y": -173.5,
+									"z": -10.085000038146973
+								}
+							}
+						},
+						"m_rMainItemKey": {
+							"type": "SEntityTemplateReference",
+							"value": "cafedc97705859c6",
+							"postInit": true
+						},
+						"m_bSpawnOnStart": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "fffffffffffffffe",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafef278e2dcbd3a",
+				{
+					"parent": "cafeb8a15a58e192",
+					"name": "ItemSpawner_CigarettePack_Garage",
+					"factory": "[modules:/zitemspawner.class].pc_entitytype",
+					"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -60
+								},
+								"position": {
+									"x": 36.3,
+									"y": -150.58,
+									"z": -9.436
+								}
+							}
+						},
+						"m_rMainItemKey": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe09a560b345bd",
+							"postInit": true
+						},
+						"m_bSpawnOnStart": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "fffffffffffffffe",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2cc3dd0beb8b",
+				{
+					"parent": "cafeb8a15a58e192",
+					"name": "ItemSpawner_Joint_Infirmary",
+					"factory": "[modules:/zitemspawner.class].pc_entitytype",
+					"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 67.99999940996045
+								},
+								"position": {
+									"x": 12.504999923706055,
+									"y": -166.1,
+									"z": -18.163999557495117
+								}
+							}
+						},
+						"m_rMainItemKey": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe101112b49f84",
+							"postInit": true
+						},
+						"m_bSpawnOnStart": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "fffffffffffffffe",
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
