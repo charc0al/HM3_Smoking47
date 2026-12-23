@@ -1027,15 +1027,15 @@
 							"value": {
 								"rotation": { "x": 0, "y": 0, "z": 0 },
 								"position": {
-									"x": 0.045,
-									"y": 0.478,
-									"z": 1.09
+									"x": 0.14,
+									"y": 0.075,
+									"z": 0.28
 								}
 							}
 						},
 						"m_eidParent": {
 							"type": "SEntityTemplateReference",
-							"value": "cafe6158ac0cca48",
+							"value": "cafe89a5369ec4d1",
 							"postInit": true
 						}
 					}
@@ -1073,44 +1073,98 @@
 		},
 		{
 			"AddEntity": [
+				"cafec1bd28f8796b",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "BoxVolume_RollActivation",
+					"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+					"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+					"properties": {
+						"m_bVisible": { "type": "bool", "value": true },
+						"m_vGlobalSize": {
+							"type": "SVector3",
+							"value": { "x": 3, "y": 2.6, "z": 3 }
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						},
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": { "x": 0.1, "y": -0.7, "z": 0 }
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
 				"cafe7e81eb61d466",
 				{
 					"parent": "cafeaa7a9f9321b2",
-					"name": "Interaction_MainActionHelper_Roll",
-					"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_mainactionhelper_noglow.entitytemplate].pc_entitytype",
-					"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_mainactionhelper_noglow.entitytemplate].pc_entityblueprint",
+					"name": "HM5Action_Roll",
+					"factory": "[modules:/zhm5action.class].pc_entitytype",
+					"blueprint": "[modules:/zhm5action.class].pc_entityblueprint",
 					"properties": {
-						"m_bWorldAlignPrompt": {
-							"type": "bool",
-							"value": true
-						},
-						"m_bWorldAlignRotateHorizontalOnly": {
-							"type": "bool",
-							"value": true
-						},
 						"m_aSubactions": {
 							"type": "TArray<SEntityTemplateReference>",
 							"value": ["cafe31cdce9794c9"],
 							"postInit": true
+						},
+						"m_bRequiresHitmanFacing": {
+							"type": "bool",
+							"value": false
 						},
 						"m_aPromptPositions": {
 							"type": "TArray<SEntityTemplateReference>",
 							"value": ["cafef37159df5c16"],
 							"postInit": true
 						},
-						"m_Object": {
-							"type": "SEntityTemplateReference",
-							"value": "cafe6158ac0cca48",
-							"postInit": true
-						},
-						"m_eidParent": {
-							"type": "SEntityTemplateReference",
-							"value": "cafe6158ac0cca48",
-							"postInit": true
-						},
 						"m_aUIHighlightGeom": {
 							"type": "TArray<SEntityTemplateReference>",
 							"value": ["cafe89a5369ec4d1"],
+							"postInit": true
+						},
+						"m_aIgnoreCollisionGeom": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": []
+						},
+						"m_bWorldAlignPrompt": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bWorldAlignRotateHorizontalOnly": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bIgnoreCollision": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bRequiresHitmanInFront": {
+							"type": "bool",
+							"value": false
+						},
+						"m_Object": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						},
+						"m_sDefaultItemName": {
+							"type": "ZString",
+							"value": "Roll"
+						},
+						"m_sActionName": {
+							"type": "ZString",
+							"value": "use"
+						},
+						"m_rActivateBoxVolume": {
+							"type": "SEntityTemplateReference",
+							"value": "cafec1bd28f8796b",
 							"postInit": true
 						}
 					}
@@ -1122,17 +1176,17 @@
 				"cafe31cdce9794c9",
 				{
 					"parent": "cafeaa7a9f9321b2",
-					"name": "Interaction_Subaction_Roll",
-					"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entitytype",
-					"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction.entitytemplate].pc_entityblueprint",
+					"name": "Subaction_Roll",
+					"factory": "[modules:/zsubaction.class].pc_entitytype",
+					"blueprint": "[modules:/zsubaction.class].pc_entityblueprint",
 					"properties": {
 						"m_eActionType": {
 							"type": "EActionType",
 							"value": "AT_USE_NORMAL"
 						},
-						"m_bCanBeOperatedFromAnyAngle": {
-							"type": "bool",
-							"value": true
+						"m_eInputAction": {
+							"type": "EHM5GameInputFlag",
+							"value": "eGameInputActionDoor"
 						},
 						"m_sPromptText": {
 							"type": "ZString",
@@ -1142,41 +1196,62 @@
 							"type": "ZString",
 							"value": ""
 						},
-						"m_bCanBeOperatedWithItemsInHand": {
-							"type": "bool",
-							"value": true
-						},
-						"m_RuntimeNetworkResourceID": {
-							"type": "ZRuntimeResourceID",
-							"value": null
-						},
-						"m_bUseAnimlayer": {
-							"type": "bool",
-							"value": false
-						},
-						"m_nAnimlayerTime": {
-							"type": "float32",
-							"value": 1.12
-						},
-						"m_bInterruptibleAction": {
-							"type": "bool",
-							"value": false
-						},
-						"m_bIsIllegal": { "type": "bool", "value": false },
-						"m_eInputAction": {
-							"type": "EHM5GameInputFlag",
-							"value": "eGameInputActionDoor"
-						},
 						"m_rPromptTextResource": {
 							"type": "ZRuntimeResourceID",
 							"value": {
 								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_roll.sweetline].pc_sweetline",
 								"flag": "5F"
 							}
+						},
+						"m_bCanBeOperatedWithItemsInHand": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCanBeOperatedFromAnyAngle": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bOverrideInteractionRange": {
+							"type": "bool",
+							"value": true
+						},
+						"m_fOverrideInteractionRangeValue": {
+							"type": "float32",
+							"value": 2
+						},
+						"m_bShowUnusableAsGrayedInteraction": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bPlaySwipeIfThereIsNoAnim": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bRestorePreSubactionItems": {
+							"type": "bool",
+							"value": false
+						},
+						"m_rContextLocation": {
+							"type": "SEntityTemplateReference",
+							"value": "cafee6f3309e0e35",
+							"postInit": true
+						},
+						"m_rContextObjectSpatial": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe89a5369ec4d1",
+							"postInit": true
+						},
+						"m_bIgnoreCollision": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCanBeOperatedWithItemInLeftHand": {
+							"type": "bool",
+							"value": true
 						}
 					},
 					"events": {
-						"Completed": {
+						"PromptExecuted": {
 							"EnterSafeZone": ["cafe34e188d0ed97"]
 						}
 					}
