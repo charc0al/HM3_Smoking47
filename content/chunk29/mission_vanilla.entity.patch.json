@@ -14,11 +14,15 @@
 						"m_mTransform": {
 							"type": "SMatrix43",
 							"value": {
-								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 89.9999965849052
+								},
 								"position": {
-									"x": 26.15,
-									"y": -187,
-									"z": 0.2222
+									"x": 22.149999618530273,
+									"y": -178.0,
+									"z": 0.25
 								}
 							}
 						},
@@ -2383,6 +2387,836 @@
 							"Deactivate": ["cafe658b7aac5e29"],
 							"TransmitFalse": ["cafe315de497b8d4"],
 							"In": ["cafe37bdcd2bcb6f", "cafe1eec24589795"]
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0ed0d3046238",
+				{
+					"parent": "cafe6158ac0cca48",
+					"name": "RooftopGarden",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe7f9dd4ba79b1",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "LaboratoryCrate_Leafy",
+					"factory": "[assembly:/_pro/environment/templates/props/laboratory/laboratory_props.template?/laboratory_crate_hightech_b_bottom_only.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/environment/templates/props/laboratory/laboratory_props.template?/laboratory_crate_hightech_b_bottom_only.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 89.9999965849052
+								},
+								"position": {
+									"x": -1.950000047683716,
+									"y": 0.05999755859375,
+									"z": 0.0
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe510e00798727",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "CrateLeaves",
+					"factory": "00E66601B026B62D",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -179.94404708809589
+								},
+								"position": {
+									"x": -0.01092529296875,
+									"y": -0.05041282996535301,
+									"z": 0.4699999988079071
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafedc72bd9baef8",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant01",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 27.748828902518767,
+									"y": 40.970088181209455,
+									"z": -39.78903753628639
+								},
+								"position": {
+									"x": -0.14889100193977356,
+									"y": 0.098021999001503,
+									"z": 0.5
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec3b66f5b17c7",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant02",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 15.519414857174034,
+									"y": -31.451575426121096,
+									"z": 66.50837929177095
+								},
+								"position": {
+									"x": 0.5481489896774292,
+									"y": -0.22451800107955933,
+									"z": 0.5
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1"
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.699999988079071,
+								"y": 0.699999988079071,
+								"z": 0.699999988079071
+							}
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2310cf5b2601",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant03",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 51.89003592261419,
+									"y": -0.6249354382276731,
+									"z": 89.03979191413488
+								},
+								"position": {
+									"x": 0.28414198756217957,
+									"y": 0.09075900167226791,
+									"z": 0.5
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec25781502f9a",
+				{
+					"parent": "cafe7f9dd4ba79b1",
+					"name": "Plant04",
+					"factory": "0078C49DC0E9D312",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": 32.86366947505427,
+									"y": -7.626384176797361,
+									"z": -151.88521830687395
+								},
+								"position": {
+									"x": -0.45348700881004333,
+									"y": -0.17987099289894104,
+									"z": 0.5
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 0.800000011920929,
+								"y": 0.800000011920929,
+								"z": 0.800000011920929
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe7f9dd4ba79b1"
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8e7161982482",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_01",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 25 },
+								"position": {
+									"x": -3.42,
+									"y": -0.76,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe64641b146896",
+				{
+					"parent": "cafe8e7161982482",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe8e7161982482",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec571c0c723b0",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_02",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 140 },
+								"position": {
+									"x": -3.49,
+									"y": 0.29,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec44837f19da4",
+				{
+					"parent": "cafec571c0c723b0",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafec571c0c723b0",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafea967028b3bbb",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_03",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 65 },
+								"position": {
+									"x": 2.16,
+									"y": -0.55,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeb9dec3e2ccec",
+				{
+					"parent": "cafea967028b3bbb",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafea967028b3bbb",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe405c8925a8bb",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_04",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": -65 },
+								"position": {
+									"x": 3.09,
+									"y": -0.74,
+									"z": -0.267
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe3430a220d4ba",
+				{
+					"parent": "cafe405c8925a8bb",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe405c8925a8bb",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe2df71f24f3d9",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_05",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -0.055952911904113965
+								},
+								"position": {
+									"x": 2.899993896484375,
+									"y": 0.2700030207633972,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafeac5b3ef11985",
+				{
+					"parent": "cafe2df71f24f3d9",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe2df71f24f3d9",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe623351e9a2b5",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_06",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 149.99997622917527
+								},
+								"position": {
+									"x": 3.899993896484375,
+									"y": 0.27000105381011963,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe10296cc20ef4",
+				{
+					"parent": "cafe623351e9a2b5",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe623351e9a2b5",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe76e5a158eebc",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_07",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": 169.99999333571898
+								},
+								"position": {
+									"x": 3.899993896484375,
+									"y": -0.7299989461898804,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe38c292cef901",
+				{
+					"parent": "cafe76e5a158eebc",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe76e5a158eebc",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe63aefd37a809",
+				{
+					"parent": "cafe0ed0d3046238",
+					"name": "CannabisPlant_08",
+					"factory": "0086F8F28533AEE1",
+					"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": {
+									"x": -0.0,
+									"y": 0.0,
+									"z": -149.99977508236506
+								},
+								"position": {
+									"x": 4.899993896484375,
+									"y": -0.7299990057945251,
+									"z": -0.2669999897480011
+								}
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe6158ac0cca48",
+							"postInit": true
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": { "x": 1.5, "y": 1.5, "z": 1.5 }
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafead7ab1eb8680",
+				{
+					"parent": "cafe63aefd37a809",
+					"name": "Dirt",
+					"factory": "[assembly:/_pro/environment/geometry/props/decorative/plant_pots_a.wl2?/pot_round_dirt_a.prim].pc_entitytype",
+					"blueprint": "[assembly:/templates/geometrytemplatenocoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_mTransform": {
+							"type": "SMatrix43",
+							"value": {
+								"rotation": { "x": 0, "y": 0, "z": 0 },
+								"position": {
+									"x": 0,
+									"y": 0,
+									"z": 0.281002014875412
+								}
+							}
+						},
+						"m_PrimitiveScale": {
+							"type": "SVector3",
+							"value": {
+								"x": 1.0700000524520874,
+								"y": 1.0700000524520874,
+								"z": 1.0700000524520874
+							}
+						},
+						"m_eidParent": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe63aefd37a809",
+							"postInit": true
 						}
 					}
 				}

@@ -934,6 +934,18 @@
     {
       "runtimeID": "004D51FBE90B71A4",
       "toChunk": 29
+    },
+    {
+      "runtimeID": "00A38AE477B82A0D",
+      "toChunk": 29
+    },
+    {
+      "runtimeID": "00E66601B026B62D",
+      "toChunk": 29
+    },
+    {
+      "runtimeID": "0078C49DC0E9D312",
+      "toChunk": 29
     }
   ],
   "updateCheck": "https://github.com/charc0al/HM3_Smoking47/releases/latest/download/updates.json"
