@@ -1288,9 +1288,24 @@
 						}
 					},
 					"events": {
-						"PromptExecuted": {
-							"EnterSafeZone": ["cafe34e188d0ed97"]
-						}
+						"PromptExecuted": { "In": ["cafe33e20846832f"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe33e20846832f",
+				{
+					"parent": "cafeaa7a9f9321b2",
+					"name": "SignalFork_Void_HolsterThenStartRoll",
+					"factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+					"blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+					"events": {
+						"Out01": {
+							"HolsterEquippedInstant": ["686f11258ebd65da"]
+						},
+						"Out02": { "EnterSafeZone": ["cafe34e188d0ed97"] }
 					}
 				}
 			]
