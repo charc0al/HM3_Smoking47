@@ -1,162 +1,178 @@
 {
-	"id": "Charc0al.Smoking",
-	"name": "Smoking",
-	"description": "Makes cigarettes, cigars, and joints smokeable. Light up, 47.",
-	"authors": ["Charc0al"],
-	"version": "1.1.0",
-	"frameworkVersion": "3.0.10",
-	"url": "https://github.com/charc0al/HM3_Smoking47",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": {
-		"contentFolders": ["content"],
-		"deployAfter": ["TeamTraditions.TraditionsOfTheTrade@^1.1.0"],
-		"localisation": {
-			"UI_STONED47_ACTION_SMOKE": {
-				"english": "Smoke",
-				"french": "Fumer",
-				"italian": "Fumare",
-				"german": "Rauchen",
-				"spanish": "Fumar",
-				"russian": "Покурить",
-				"chineseSimplified": "吸烟",
-				"chineseTraditional": "吸菸",
-				"japanese": "吸う"
-			},
-			"UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": {
-				"english": "Smoking",
-				"french": "Fumer",
-				"italian": "Fumo",
-				"german": "Rauchen",
-				"spanish": "Fumar",
-				"russian": "Курение",
-				"chineseSimplified": "吸烟",
-				"chineseTraditional": "吸菸",
-				"japanese": "喫煙"
-			},
-			"UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": {
-				"english": "Smoking",
-				"french": "Fumer",
-				"italian": "Fumo",
-				"german": "Rauchen",
-				"spanish": "Fumar",
-				"russian": "Курение",
-				"chineseSimplified": "吸烟",
-				"chineseTraditional": "吸菸",
-				"japanese": "喫煙"
-			},
-			"UI_STONED47_ACTION_OFFER": {
-				"english": "Offer",
-				"french": "Offrir",
-				"italian": "Offrire",
-				"german": "Anbieten",
-				"spanish": "Ofrecer",
-				"russian": "Предложить",
-				"chineseSimplified": "提供",
-				"chineseTraditional": "提供",
-				"japanese": "オファー"
-			},
-			"UI_STONED47_ACTION_SHARE": {
-				"english": "Share",
-				"french": "Partager",
-				"italian": "Condividere",
-				"german": "Teilen",
-				"spanish": "Compartir",
-				"russian": "Поделиться",
-				"chineseSimplified": "分享",
-				"chineseTraditional": "分享",
-				"japanese": "与える"
-			},
-			"UI_STONED47_ACTION_GET_STONED": {
-				"english": "Get Stoned",
-				"french": "Se défoncer",
-				"italian": "Sballati",
-				"german": "Kiff dich zu",
-				"spanish": "Colocarse",
-				"russian": "Укуриться",
-				"chineseSimplified": "变得恍惚",
-				"chineseTraditional": "變得恍惚",
-				"japanese": "ハイになる"
-			},
-			"UI_STONED47_ACTION_PASS_TIME": {
-				"english": "Pass time",
-				"french": "Passer le temps",
-				"italian": "Trascorrere il tempo",
-				"german": "Zeit vertreiben",
-				"spanish": "Pasar el tiempo",
-				"russian": "Коротать время",
-				"chineseSimplified": "打发时间",
-				"chineseTraditional": "打發時間",
-				"japanese": "時間をつぶす"
-			},
-			"UI_STONED47_JOINT_NAME": {
-				"english": "Joint",
-				"italian": "Canna di hashish",
-				"russian": "Косяк",
-				"chineseSimplified": "大麻烟卷",
-				"chineseTraditional": "大麻煙卷",
-				"japanese": "マリファナタバコ"
-			},
-			"UI_STONED47_JOINT_MK_II_NAME": {
-				"english": "Joint Mk II",
-				"italian": "Canna di hashish Mk II",
-				"russian": "Косяк Mk II",
-				"chineseSimplified": "大麻烟卷 Mk II",
-				"chineseTraditional": "大麻煙卷 Mk II",
-				"japanese": "マリファナタバコ Mk II"
-			}
-		},
-		"localisedLines": {
-			"[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_smoke.sweetline].pc_sweetline": "UI_STONED47_ACTION_SMOKE",
-			"[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_offer.sweetline].pc_sweetline": "UI_STONED47_ACTION_OFFER",
-			"[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_share.sweetline].pc_sweetline": "UI_STONED47_ACTION_SHARE",
-			"[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_get_stoned.sweetline].pc_sweetline": "UI_STONED47_ACTION_GET_STONED",
-			"[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_pass_time.sweetline].pc_sweetline": "UI_STONED47_ACTION_PASS_TIME"
-		}
-	},
-	"options": [
-		{
-			"id": "safehouse-smoking-items",
-			"type": "boolean",
-			"name": "Safehouse Smoking Items",
-			"description": "Adds cigar box by the fireplace, cigarette pack in the garage by the fuse box, and something very nice on the roof :)",
-			"defaultValue": true,
-			"data": {
-				"contentFolders": ["safehouse"],
-				"localisation": {
-					"UI_STONED47_ACTION_ROLL": {
-						"english": "Roll",
-						"french": "Rouler",
-						"italian": "Rolla",
-						"german": "Drehen",
-						"spanish": "Liar",
-						"russian": "Скрутить",
-						"chineseSimplified": "卷制",
-						"chineseTraditional": "捲製",
-						"japanese": "巻く"
-					}
-				},
-				"localisedLines": {
-					"[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_roll.sweetline].pc_sweetline": "UI_STONED47_ACTION_ROLL"
-				}
-			}
-		},
-		{
-			"id": "freelancer-crash-fix",
-			"type": "boolean",
-			"name": "Freelancer crash fix (Not needed in SMFv3, PROBABLY)",
-			"description": "Removes two safehouse carpets to prevent intermittent loading crashes in SMFv2. DO NOT use this checkbox if you have the same checkbox enabled in my Alcohol mod. PROBABLY not needed in SMFv3, but leaving it here for now just in case.",
-			"defaultValue": false,
-			"data": { "contentFolders": ["freelancer_crash_fix"] }
-		},
-		{
-			"id": "traditions-elevators",
-			"type": "conditional",
-			"condition": "mod_enabled(\"TeamTraditions.TraditionsOfTheTrade@^1.1.0\")",
-			"data": {
-				"contentFolders": [
-					"traditions_elevators"
-				]
-			}
-		}
-	]
+  "id": "Charc0al.Smoking",
+  "name": "Smoking",
+  "description": "Makes cigarettes, cigars, and joints smokeable. Light up, 47.",
+  "authors": [
+    "Charc0al"
+  ],
+  "version": "1.2.0",
+  "frameworkVersion": "3.0.10",
+  "url": "https://github.com/charc0al/HM3_Smoking47",
+  "conditions": {
+    "supportedGames": [
+      "h3"
+    ]
+  },
+  "data": {
+    "contentFolders": [
+      "content"
+    ],
+    "deployAfter": [
+      "TeamTraditions.TraditionsOfTheTrade@^1.1.0"
+    ],
+    "localisation": {
+      "UI_STONED47_ACTION_SMOKE": {
+        "english": "Smoke",
+        "french": "Fumer",
+        "italian": "Fumare",
+        "german": "Rauchen",
+        "spanish": "Fumar",
+        "russian": "Покурить",
+        "chineseSimplified": "吸烟",
+        "chineseTraditional": "吸菸",
+        "japanese": "吸う"
+      },
+      "UI_ITEM_SUBTYPE_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": {
+        "english": "Smoking",
+        "french": "Fumer",
+        "italian": "Fumo",
+        "german": "Rauchen",
+        "spanish": "Fumar",
+        "russian": "Курение",
+        "chineseSimplified": "吸烟",
+        "chineseTraditional": "吸菸",
+        "japanese": "喫煙"
+      },
+      "UI_ITEM_SUBTYPE_IN_PLURAL_EVERGREEN_KILL_METHOD_ACCIDENT_BURN": {
+        "english": "Smoking",
+        "french": "Fumer",
+        "italian": "Fumo",
+        "german": "Rauchen",
+        "spanish": "Fumar",
+        "russian": "Курение",
+        "chineseSimplified": "吸烟",
+        "chineseTraditional": "吸菸",
+        "japanese": "喫煙"
+      },
+      "UI_STONED47_ACTION_OFFER": {
+        "english": "Offer",
+        "french": "Offrir",
+        "italian": "Offrire",
+        "german": "Anbieten",
+        "spanish": "Ofrecer",
+        "russian": "Предложить",
+        "chineseSimplified": "提供",
+        "chineseTraditional": "提供",
+        "japanese": "オファー"
+      },
+      "UI_STONED47_ACTION_SHARE": {
+        "english": "Share",
+        "french": "Partager",
+        "italian": "Condividere",
+        "german": "Teilen",
+        "spanish": "Compartir",
+        "russian": "Поделиться",
+        "chineseSimplified": "分享",
+        "chineseTraditional": "分享",
+        "japanese": "与える"
+      },
+      "UI_STONED47_ACTION_GET_STONED": {
+        "english": "Get Stoned",
+        "french": "Se défoncer",
+        "italian": "Sballati",
+        "german": "Kiff dich zu",
+        "spanish": "Colocarse",
+        "russian": "Укуриться",
+        "chineseSimplified": "变得恍惚",
+        "chineseTraditional": "變得恍惚",
+        "japanese": "ハイになる"
+      },
+      "UI_STONED47_ACTION_PASS_TIME": {
+        "english": "Pass time",
+        "french": "Passer le temps",
+        "italian": "Trascorrere il tempo",
+        "german": "Zeit vertreiben",
+        "spanish": "Pasar el tiempo",
+        "russian": "Коротать время",
+        "chineseSimplified": "打发时间",
+        "chineseTraditional": "打發時間",
+        "japanese": "時間をつぶす"
+      },
+      "UI_STONED47_JOINT_NAME": {
+        "english": "Joint",
+        "italian": "Canna di hashish",
+        "russian": "Косяк",
+        "chineseSimplified": "大麻烟卷",
+        "chineseTraditional": "大麻煙卷",
+        "japanese": "マリファナタバコ"
+      },
+      "UI_STONED47_JOINT_MK_II_NAME": {
+        "english": "Joint Mk II",
+        "italian": "Canna di hashish Mk II",
+        "russian": "Косяк Mk II",
+        "chineseSimplified": "大麻烟卷 Mk II",
+        "chineseTraditional": "大麻煙卷 Mk II",
+        "japanese": "マリファナタバコ Mk II"
+      }
+    },
+    "localisedLines": {
+      "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_smoke.sweetline].pc_sweetline": "UI_STONED47_ACTION_SMOKE",
+      "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_offer.sweetline].pc_sweetline": "UI_STONED47_ACTION_OFFER",
+      "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_share.sweetline].pc_sweetline": "UI_STONED47_ACTION_SHARE",
+      "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_get_stoned.sweetline].pc_sweetline": "UI_STONED47_ACTION_GET_STONED",
+      "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_pass_time.sweetline].pc_sweetline": "UI_STONED47_ACTION_PASS_TIME"
+    }
+  },
+  "options": [
+    {
+      "id": "safehouse-smoking-items",
+      "type": "boolean",
+      "name": "Safehouse Smoking Items",
+      "description": "Adds cigar box by the fireplace, cigarette pack in the garage by the fuse box, and something very nice on the roof :)",
+      "defaultValue": true,
+      "data": {
+        "contentFolders": [
+          "safehouse"
+        ],
+        "localisation": {
+          "UI_STONED47_ACTION_ROLL": {
+            "english": "Roll",
+            "french": "Rouler",
+            "italian": "Rolla",
+            "german": "Drehen",
+            "spanish": "Liar",
+            "russian": "Скрутить",
+            "chineseSimplified": "卷制",
+            "chineseTraditional": "捲製",
+            "japanese": "巻く"
+          }
+        },
+        "localisedLines": {
+          "[assembly:/localization/hitman6/conversations/ui/pro/stoned47_actions.sweetmenutext?/ui_stoned47_action_roll.sweetline].pc_sweetline": "UI_STONED47_ACTION_ROLL"
+        }
+      }
+    },
+    {
+      "id": "freelancer-crash-fix",
+      "type": "boolean",
+      "name": "Freelancer crash fix (Not needed in SMFv3, PROBABLY)",
+      "description": "Removes two safehouse carpets to prevent intermittent loading crashes in SMFv2. DO NOT use this checkbox if you have the same checkbox enabled in my Alcohol mod. PROBABLY not needed in SMFv3, but leaving it here for now just in case.",
+      "defaultValue": false,
+      "data": {
+        "contentFolders": [
+          "freelancer_crash_fix"
+        ]
+      }
+    },
+    {
+      "id": "traditions-elevators",
+      "type": "conditional",
+      "condition": "mod_enabled(\"TeamTraditions.TraditionsOfTheTrade@^1.1.0\")",
+      "data": {
+        "contentFolders": [
+          "traditions_elevators"
+        ]
+      }
+    }
+  ]
 }
