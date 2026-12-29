@@ -9,6 +9,7 @@
 	"conditions": { "supportedGames": ["h3"] },
 	"data": {
 		"contentFolders": ["content"],
+		"deployAfter": ["TeamTraditions.TraditionsOfTheTrade@^1.1.0"],
 		"localisation": {
 			"UI_STONED47_ACTION_SMOKE": {
 				"english": "Smoke",
@@ -146,6 +147,16 @@
 			"description": "Removes two safehouse carpets to prevent intermittent loading crashes in SMFv2. DO NOT use this checkbox if you have the same checkbox enabled in my Alcohol mod. PROBABLY not needed in SMFv3, but leaving it here for now just in case.",
 			"defaultValue": false,
 			"data": { "contentFolders": ["freelancer_crash_fix"] }
+		},
+		{
+			"id": "traditions-elevators",
+			"type": "conditional",
+			"condition": "mod_enabled(\"TeamTraditions.TraditionsOfTheTrade@^1.1.0\")",
+			"data": {
+				"contentFolders": [
+					"traditions_elevators"
+				]
+			}
 		}
 	]
 }
